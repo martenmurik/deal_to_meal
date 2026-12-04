@@ -1,19 +1,5 @@
 [
     {
-        "name": "Light majonees, HELLMANN'S, 405ml",
-        "price": 2.39,
-        "old_price": 4.89,
-        "image": "https://www.selver.ee/img/800/800/resize/8/7/8720182108739.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Kiirnuudlid tomatimaitselised, KNORR, 65 g",
-        "price": 0.59,
-        "old_price": 1.15,
-        "image": "https://www.selver.ee/img/800/800/resize/8/7/8714100750612.jpg",
-        "store": "Selver"
-    },
-    {
         "name": "Karboniseeritud looduslik mineraalvesi 6-pakk, BORJOMI, 6 x 1 L",
         "price": 12.49,
         "old_price": 14.990000000000002,
@@ -32,6 +18,20 @@
         "price": 3.99,
         "old_price": 4.99,
         "image": "https://www.selver.ee/img/800/800/resize/8/0/8000500330074.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Light majonees, HELLMANN'S, 405ml",
+        "price": 2.39,
+        "old_price": 4.89,
+        "image": "https://www.selver.ee/img/800/800/resize/8/7/8720182108739.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Kiirnuudlid tomatimaitselised, KNORR, 65 g",
+        "price": 0.59,
+        "old_price": 1.15,
+        "image": "https://www.selver.ee/img/800/800/resize/8/7/8714100750612.jpg",
         "store": "Selver"
     },
     {
@@ -2026,14 +2026,14 @@
         "name": "Täiendsööt täiskasvanud kassidele Hydralife lõhega, PURINA ONE, 50g",
         "price": 0.6499999999999999,
         "old_price": 1.09,
-        "image": "https://www.selver.ee/img/800/800/resize/0/8/08445291535435.jpg",
+        "image": "https://www.selver.ee/img/800/800/resize/8/4/8445291535435.jpg",
         "store": "Selver"
     },
     {
         "name": "Täiendsööt täiskasvanud kassidele Hydralife kanaga, PURINA ONE, 50g",
         "price": 0.6499999999999999,
         "old_price": 1.09,
-        "image": "https://www.selver.ee/img/800/800/resize/0/8/08445291535541.jpg",
+        "image": "https://www.selver.ee/img/800/800/resize/8/4/8445291535541.jpg",
         "store": "Selver"
     },
     {
@@ -3528,6 +3528,20 @@
         "store": "Selver"
     },
     {
+        "name": "HULGI Koorene jogurt maasikatega 3tk, FARMI, 3 x 400g",
+        "price": 3.9,
+        "old_price": 4.47,
+        "image": "https://www.selver.ee/img/800/800/resize/0/2/0210300003964.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "HULGI Koorene jogurt virsikutega 3tk, FARMI, 3 x 400g",
+        "price": 3.9,
+        "old_price": 4.47,
+        "image": "https://www.selver.ee/img/800/800/resize/0/2/0210300003957.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "HULGI Hapukoor 20% laktoosivaba tops 3tk, TERE, 3 x 300g",
         "price": 4.2,
         "old_price": 4.47,
@@ -3906,6 +3920,20 @@
         "store": "Selver"
     },
     {
+        "name": "HULGI Juustu mix 3tk, FARMI, 3 x 200g",
+        "price": 7.65,
+        "old_price": 8.37,
+        "image": "https://www.selver.ee/img/800/800/resize/0/2/0210300003681.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "HULGI Juustusnäkk 3tk, FARMI, 3 x 200g",
+        "price": 7.65,
+        "old_price": 8.37,
+        "image": "https://www.selver.ee/img/800/800/resize/0/2/0210300003674.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "HULGI Sinihallitusjuust 3tk, ROYAL BLUE, 3 x 100g",
         "price": 4.95,
         "old_price": 5.67,
@@ -4102,6 +4130,13 @@
         "store": "Selver"
     },
     {
+        "name": "HULGI Mandlijook magustamata 8tk, ALPRO, 8 x 1 l",
+        "price": 18,
+        "old_price": 20.72,
+        "image": "https://www.selver.ee/img/800/800/resize/2/1/210300003414.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Originaal majonees, HELLMANN'S, 625 ml",
         "price": 3.49,
         "old_price": 6.75,
@@ -4225,6 +4260,13 @@
         "price": 39.900000000000006,
         "old_price": 43.47,
         "image": "https://www.selver.ee/img/800/800/resize/0/2/0213500000290.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "HULGI Köögikoor 15% laktoosivaba 3tk, FARMI, 3 x 400 g",
+        "price": 4.05,
+        "old_price": 4.47,
+        "image": "https://www.selver.ee/img/800/800/resize/0/2/0210300003117.jpg",
         "store": "Selver"
     },
     {
@@ -4452,6 +4494,13 @@
         "store": "Selver"
     },
     {
+        "name": "HULGI Penne Rigate torukesed 2tk, BARILLA, 2 x 500g",
+        "price": 3.2,
+        "old_price": 4.9,
+        "image": "https://www.selver.ee/img/800/800/resize/0/2/0213000000950.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "HULGI Tomatiketšup 2tk, FELIX, 2 x 500g",
         "price": 4.3,
         "old_price": 4.58,
@@ -4512,6 +4561,13 @@
         "price": 1.35,
         "old_price": 1.5899999999999999,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4744891011788.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Arbuusimahlajook gaseeritud, GREPPO, 320 ml",
+        "price": 1.35,
+        "old_price": 1.5899999999999999,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4744891011771.jpg",
         "store": "Selver"
     },
     {
@@ -4589,6 +4645,13 @@
         "price": 24,
         "old_price": 25.98,
         "image": "https://www.selver.ee/img/800/800/resize/0/2/0215500000287.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "HULGI Eesti juust viilud 2tk, EPIIM, 2 x 300g",
+        "price": 4.5,
+        "old_price": 4.98,
+        "image": "https://www.selver.ee/img/800/800/resize/0/2/0210300002479.jpg",
         "store": "Selver"
     },
     {
@@ -4911,6 +4974,20 @@
         "price": 2.75,
         "old_price": 3.61,
         "image": "https://www.selver.ee/img/800/800/resize/3/0/3038359010101.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "HULGI Sulatatud juust premium 3tk, MEREVAIK, 3 x 170g",
+        "price": 4.95,
+        "old_price": 5.37,
+        "image": "https://www.selver.ee/img/800/800/resize/0/2/0210300001533.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "HULGI Kommikarp Toffifee 3tk, TOFFIFEE, 3 x 125g",
+        "price": 7.59,
+        "old_price": 9.15,
+        "image": "https://www.selver.ee/img/800/800/resize/2/1/215000000930.jpg",
         "store": "Selver"
     },
     {
@@ -5404,6 +5481,13 @@
         "store": "Selver"
     },
     {
+        "name": "HULGI Kohupiimapasta D-vitamiiniga laktoosivaba 4tk, TERE, 4 x 300g",
+        "price": 3.75,
+        "old_price": 4.17,
+        "image": "https://www.selver.ee/img/800/800/resize/0/2/0210300000994.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "HULGI Lahja kohupiim vanilliiniga 5tk, FARMI, 5 x 200g",
         "price": 4.25,
         "old_price": 4.95,
@@ -5712,6 +5796,13 @@
         "store": "Selver"
     },
     {
+        "name": "Verivorst maitselt mahe (seasooles), MAKS&MOORITS, 900 g",
+        "price": 2.99,
+        "old_price": 3.99,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740171009568.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Tosca ahjukook tervete pähklitega, SELVERI KÖÖK, 550 g",
         "price": 6.59,
         "old_price": 7.889999999999999,
@@ -5820,7 +5911,7 @@
         "name": "Karastusjook Coca-Cola, COCA-COLA, 200 ml",
         "price": 0.59,
         "old_price": 0.8,
-        "image": "https://www.selver.ee/img/800/800/resize/5/0/5000112615166.jpg",
+        "image": "https://www.selver.ee/img/800/800/resize/5/4/5449000011114.jpg",
         "store": "Selver"
     },
     {
@@ -5891,6 +5982,13 @@
         "price": 13.49,
         "old_price": 24.29,
         "image": "https://www.selver.ee/img/800/800/resize/7/3/7310050012520.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "HULGI Must näkileib päevalilleseemnetega 4tk, FAZER, 4 x 150 g",
+        "price": 6.799999999999999,
+        "old_price": 7.56,
+        "image": "https://www.selver.ee/img/800/800/resize/0/2/0215000000343.jpg",
         "store": "Selver"
     },
     {
@@ -7059,7 +7157,7 @@
         "name": "Täissööt. Kiisueine lambaliha-roheliste ubadega, GOURMET GOLD, 85g",
         "price": 0.59,
         "old_price": 0.95,
-        "image": "https://www.selver.ee/img/800/800/resize/0/7/07613035465695.jpg",
+        "image": "https://www.selver.ee/img/800/800/resize/7/6/7613035465695.jpg",
         "store": "Selver"
     },
     {
@@ -7871,14 +7969,14 @@
         "name": "Täissööt. Kassikonserv tuunikalapasteet, GOURMET GOLD, 85g",
         "price": 0.59,
         "old_price": 0.95,
-        "image": "https://www.selver.ee/img/800/800/resize/0/7/07613031808649.jpg",
+        "image": "https://www.selver.ee/img/800/800/resize/7/6/7613031808649.jpg",
         "store": "Selver"
     },
     {
         "name": "Täissööt. Kassikonserv kanapasteet, GOURMET GOLD, 85g",
         "price": 0.59,
         "old_price": 0.95,
-        "image": "https://www.selver.ee/img/800/800/resize/0/7/07613031806171.jpg",
+        "image": "https://www.selver.ee/img/800/800/resize/7/6/7613031806171.jpg",
         "store": "Selver"
     },
     {
@@ -7892,7 +7990,7 @@
         "name": "Täissööt. Kassikonserv loomalihapasteet, GOURMET GOLD, 85g",
         "price": 0.59,
         "old_price": 0.95,
-        "image": "https://www.selver.ee/img/800/800/resize/0/7/07613033776281.jpg",
+        "image": "https://www.selver.ee/img/800/800/resize/7/6/7613033776281.jpg",
         "store": "Selver"
     },
     {
@@ -7934,7 +8032,7 @@
         "name": "Küüslaugu salsa, SANTA MARIA, 230 g",
         "price": 2.59,
         "old_price": 3.29,
-        "image": "https://www.selver.ee/img/800/800/resize/0/7/07311312000989.jpg",
+        "image": "https://www.selver.ee/img/800/800/resize/7/3/7311312000989.jpg",
         "store": "Selver"
     },
     {
@@ -8018,7 +8116,7 @@
         "name": "Roheline purutee Gunpowder, TWININGS, 100 g",
         "price": 5.1899999999999995,
         "old_price": 6.390000000000001,
-        "image": "https://www.selver.ee/img/800/800/resize/0/0/0070177029784.jpg",
+        "image": "https://www.selver.ee/img/800/800/resize/7/0/70177029784.jpg",
         "store": "Selver"
     },
     {
@@ -8319,14 +8417,14 @@
         "name": "Kohvikapslid Dolce Gusto Cappucino, NESCAFE, 16 tk",
         "price": 5.99,
         "old_price": 8.49,
-        "image": "https://www.selver.ee/img/800/800/resize/5/0/5011546498492.jpg",
+        "image": "https://www.selver.ee/img/800/800/resize/7/6/7613036306270.jpg",
         "store": "Selver"
     },
     {
         "name": "Kohvikapslid Dolce Gusto Latte Macchiato, NESCAFE, 16 tk",
         "price": 5.99,
         "old_price": 8.49,
-        "image": "https://www.selver.ee/img/800/800/resize/5/0/5011546498386.jpg",
+        "image": "https://www.selver.ee/img/800/800/resize/7/6/7613037491159.jpg",
         "store": "Selver"
     },
     {
