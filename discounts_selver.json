@@ -1,5 +1,12 @@
 [
     {
+        "name": "Kiirnuudlid tomatimaitselised, KNORR, 65 g",
+        "price": 0.59,
+        "old_price": 1.15,
+        "image": "https://www.selver.ee/img/800/800/resize/8/7/8714100750612.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Karboniseeritud looduslik mineraalvesi 6-pakk, BORJOMI, 6 x 1 L",
         "price": 12.49,
         "old_price": 14.990000000000002,
@@ -25,13 +32,6 @@
         "price": 2.39,
         "old_price": 4.89,
         "image": "https://www.selver.ee/img/800/800/resize/8/7/8720182108739.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Kiirnuudlid tomatimaitselised, KNORR, 65 g",
-        "price": 0.59,
-        "old_price": 1.15,
-        "image": "https://www.selver.ee/img/800/800/resize/8/7/8714100750612.jpg",
         "store": "Selver"
     },
     {
@@ -1166,13 +1166,6 @@
         "price": 9.25,
         "old_price": 13.75,
         "image": "https://www.selver.ee/img/800/800/resize/0/2/0213200000705.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Kohuke koorekommi karamelliglasuuris, ALMA, 40 g",
-        "price": 0.35,
-        "old_price": 0.5,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740125639179.jpg",
         "store": "Selver"
     },
     {
@@ -2324,7 +2317,7 @@
         "store": "Selver"
     },
     {
-        "name": "Reservväelase kondenspiimaga koorejäätis vahvlitopsis, BALBIINO,",
+        "name": "Reservväelase kondenspiimaga koorejäätis vahvlitopsis, BALBIINO, 65 g",
         "price": 0.69,
         "old_price": 1.05,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4740188020358.jpg",
@@ -4662,7 +4655,7 @@
         "store": "Selver"
     },
     {
-        "name": "HULGI Klassikaline hummus 3tk, GOURMENT CLUB, 3 x 200g",
+        "name": "HULGI Klassikaline hummus 3tk, GOURMET CLUB, 3 x 200g",
         "price": 6,
         "old_price": 6.57,
         "image": "https://www.selver.ee/img/800/800/resize/2/1/210600001035.jpg",
@@ -5639,13 +5632,6 @@
         "price": 2.8899999999999997,
         "old_price": 3.89,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4740667001304.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Musta ja rohelise tee valik \"Oriental\" kinkekarbis, BASILUR, 115 g",
-        "price": 9.59,
-        "old_price": 12.99,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4792252924659.jpg",
         "store": "Selver"
     },
     {
@@ -7227,7 +7213,7 @@
         "name": "Toonik Ginger Ale, FEVER TREE, 500 ml",
         "price": 2.59,
         "old_price": 3.55,
-        "image": "https://www.selver.ee/img/800/800/resize/5/0/5060108450287.jpg",
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4751017241028.jpg",
         "store": "Selver"
     },
     {
@@ -8624,13 +8610,6 @@
         "store": "Selver"
     },
     {
-        "name": "Klementiin pakitud, 1,5 kg",
-        "price": 2.99,
-        "old_price": 3.49,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740608010037.jpg",
-        "store": "Selver"
-    },
-    {
         "name": "Sealihasnäkk, SELVER, 85 g",
         "price": 1.19,
         "old_price": 1.69,
@@ -9163,6 +9142,13 @@
         "store": "Selver"
     },
     {
+        "name": "Suitsusingike, RAKVERE, 350 g",
+        "price": 3.99,
+        "old_price": 5.99,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740003005911.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Rakvere viiner, RAKVERE, 500 g",
         "price": 2.8899999999999997,
         "old_price": 3.45,
@@ -9433,6 +9419,13 @@
         "price": 1.9899999999999998,
         "old_price": 2.49,
         "image": "https://www.selver.ee/img/800/800/resize/2/7/2700010000004.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Klementiin Clemenules, kg",
+        "price": 2.99,
+        "old_price": 3.59,
+        "image": "https://www.selver.ee/img/800/800/resize/2/7/2700003000004.jpg",
         "store": "Selver"
     },
     {
