@@ -1,16 +1,16 @@
 [
     {
-        "name": "Light majonees, HELLMANN'S, 405ml",
-        "price": 2.39,
-        "old_price": 4.89,
-        "image": "https://www.selver.ee/img/800/800/resize/8/7/8720182108739.jpg",
-        "store": "Selver"
-    },
-    {
         "name": "Kiirnuudlid tomatimaitselised, KNORR, 65 g",
         "price": 0.59,
         "old_price": 1.15,
         "image": "https://www.selver.ee/img/800/800/resize/8/7/8714100750612.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Light majonees, HELLMANN'S, 405ml",
+        "price": 2.39,
+        "old_price": 4.89,
+        "image": "https://www.selver.ee/img/800/800/resize/8/7/8720182108739.jpg",
         "store": "Selver"
     },
     {
@@ -231,6 +231,27 @@
         "store": "Selver"
     },
     {
+        "name": "HULGI Kuiv täistoit täiskasvanud koertele linnulihaga 3tk, SELVER, 3 x 10kg",
+        "price": 28.5,
+        "old_price": 32.97,
+        "image": "https://www.selver.ee/img/800/800/resize/2/1/213500000702.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "HULGI Täissööt pasteet täiskasvanud koertele veiselihaga 6tk, SELVER, 6 x 300g",
+        "price": 5.1,
+        "old_price": 5.940000000000001,
+        "image": "https://www.selver.ee/img/800/800/resize/2/1/213500000696.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "HULGI Täissööt pasteet täiskasvanud koertele lambalihaga 6tk, SELVER, 6 x 300g",
+        "price": 5.1,
+        "old_price": 5.940000000000001,
+        "image": "https://www.selver.ee/img/800/800/resize/2/1/213500000689.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "HULGI Segumahl 100% 4tk, Pfanner, 4 x 1L",
         "price": 8,
         "old_price": 9.56,
@@ -259,6 +280,55 @@
         "store": "Selver"
     },
     {
+        "name": "HULGI Või laktoosivaba 82% 2tk, TERE, 2 x 200g",
+        "price": 4.5,
+        "old_price": 4.78,
+        "image": "https://www.selver.ee/img/800/800/resize/2/1/210300004671.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "HULGI Kodujuust väherasvane laktoosivaba 3tk, TERE, 3 x 200g",
+        "price": 3.75,
+        "old_price": 4.17,
+        "image": "https://www.selver.ee/img/800/800/resize/2/1/210300004664.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "HULGI Šokolaaditahvlid Mint 2tk, AFTER EIGHT, 2 x 200g",
+        "price": 7.5,
+        "old_price": 11.579999999999998,
+        "image": "https://www.selver.ee/img/800/800/resize/2/1/215000002415.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "HULGI Kiirnuudlid vürtsika kanamaitselised 10tk, MAGGI, 10 x 59,2g",
+        "price": 3.5,
+        "old_price": 3.95,
+        "image": "https://www.selver.ee/img/800/800/resize/2/1/213000001704.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "HULGI Kanalihamaitselised kiirnuudlid 10tk, MAGGI, 10 x 59,2g",
+        "price": 3.5,
+        "old_price": 3.95,
+        "image": "https://www.selver.ee/img/800/800/resize/2/1/213000001698.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "HULGI Pink Grapefruit Tonic Water 8tk, FENTIMANS, 8 x 500 ml",
+        "price": 19.6,
+        "old_price": 22.32,
+        "image": "https://www.selver.ee/img/800/800/resize/2/1/216000001392.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "HULGI Premium Indian Tonic Water 8tk, FENTIMANS, 8 x 500 ml",
+        "price": 19.6,
+        "old_price": 22.32,
+        "image": "https://www.selver.ee/img/800/800/resize/2/1/216000001385.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "HULGI Rummimaitselised kookosega pallikesed 2tk, SELVERI KÖÖK, 2 x 200g",
         "price": 5,
         "old_price": 5.38,
@@ -280,6 +350,34 @@
         "store": "Selver"
     },
     {
+        "name": "HULGI Delikatess seahakkliha 2tk, MAKS&MOORITS, 2 x 300g",
+        "price": 4.3,
+        "old_price": 4.38,
+        "image": "https://www.selver.ee/img/800/800/resize/2/1/210100001634.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "HULGI Tortiljakrõpsud tšilli 5 tk, SANTA MARIA, 5 x 185g",
+        "price": 9,
+        "old_price": 12.95,
+        "image": "https://www.selver.ee/img/800/800/resize/2/1/213200000729.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "HULGI Piimavahvel pähklitäidisega 5tk, KNOPPERS, 5 x 25g",
+        "price": 2.49,
+        "old_price": 3.45,
+        "image": "https://www.selver.ee/img/800/800/resize/2/1/215000002323.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "HULGI Hiidkrevetisabad kooritud keedetud 41/50 2tk, KAPTEN GRANT, 2 x 320g",
+        "price": 14,
+        "old_price": 20.78,
+        "image": "https://www.selver.ee/img/800/800/resize/2/1/212000002551.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "HULGI Gouda juust viilud laktoosivaba 2tk, EPIIM, 2 x 300g",
         "price": 4.5,
         "old_price": 4.98,
@@ -287,10 +385,108 @@
         "store": "Selver"
     },
     {
+        "name": "HULGI Küpsised HIT sarapuupähkel 3tk, BAHLSEN, 3x220g",
+        "price": 5.25,
+        "old_price": 8.07,
+        "image": "https://www.selver.ee/img/800/800/resize/2/1/215000002361.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "HULGI Küpsised HIT kakao 3tk, BAHLSEN, 3x220g",
+        "price": 5.25,
+        "old_price": 8.07,
+        "image": "https://www.selver.ee/img/800/800/resize/2/1/215000002354.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "HULGI Datlid Sour Cola 3tk, TRUE DATES, 3x100g",
+        "price": 6,
+        "old_price": 8.37,
+        "image": "https://www.selver.ee/img/800/800/resize/2/1/215000002408.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "HULGI Datlid Sweet Peach 3tk, TRUE DATES, 3x100g",
+        "price": 6,
+        "old_price": 8.37,
+        "image": "https://www.selver.ee/img/800/800/resize/2/1/215000002392.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "HULGI Datlid Creamy Peanut Butter 3tk, TRUE DATES, 3x100g",
+        "price": 6,
+        "old_price": 8.37,
+        "image": "https://www.selver.ee/img/800/800/resize/2/1/215000002385.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "HULGI Datlid Sour Watermelon 3tk, TRUE DATES, 3x100g",
+        "price": 6,
+        "old_price": 8.37,
+        "image": "https://www.selver.ee/img/800/800/resize/2/1/215000002378.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "HULGI Pasta Fusilli 3tk, BARILLA, 3x500g",
+        "price": 3.21,
+        "old_price": 7.35,
+        "image": "https://www.selver.ee/img/800/800/resize/2/1/213000001711.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "HULGI Soolakaramelli popkorn 3tk, KASS ARTUR, 3x65g",
+        "price": 3.57,
+        "old_price": 5.07,
+        "image": "https://www.selver.ee/img/800/800/resize/2/1/215000002347.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "HULGI Karamelli popkorn 3tk, KASS ARTUR, 3x65g",
+        "price": 3.57,
+        "old_price": 5.07,
+        "image": "https://www.selver.ee/img/800/800/resize/2/1/215000002330.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "HULGI Vahukoorejäätis šokolaaditükkidega vahvlikoonuses 5 tk, BALBIINO, 5 x 85g",
+        "price": 5,
+        "old_price": 7.949999999999999,
+        "image": "https://www.selver.ee/img/800/800/resize/2/1/212000002568.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "HULGI Kakaokreemiga croissant-saiake  5tk, 7DAYS, 5x60g",
         "price": 3.75,
         "old_price": 3.95,
         "image": "https://www.selver.ee/img/800/800/resize/2/1/210400001044.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "HULGI Pastillid Honey Lemon pastillid 5tk, HALLS, 5 x 33,5g",
+        "price": 4.15,
+        "old_price": 6.25,
+        "image": "https://www.selver.ee/img/800/800/resize/2/1/215000002316.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "HULGI Värska Magneesium 6tk, VÄRSKA ORIGINAAL, 6 x 1 L",
+        "price": 9,
+        "old_price": 10.14,
+        "image": "https://www.selver.ee/img/800/800/resize/2/1/216000001415.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "HULGI Spordijook Greip 12tk, ARCTIC SPORT, 12 x 750ml",
+        "price": 12,
+        "old_price": 13.8,
+        "image": "https://www.selver.ee/img/800/800/resize/2/1/216000001361.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "HULGI Limonaad Null 6tk, A. LE COQ, 6 x 1,5 L",
+        "price": 6.6,
+        "old_price": 7.74,
+        "image": "https://www.selver.ee/img/800/800/resize/2/1/216000001354.jpg",
         "store": "Selver"
     },
     {
@@ -630,20 +826,6 @@
         "store": "Selver"
     },
     {
-        "name": "Panettone Milano (klassikaline), BONIFANTI, 100G",
-        "price": 3.99,
-        "old_price": 5.99,
-        "image": "https://www.selver.ee/img/800/800/resize/8/0/8009920020527.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Panettone Milano  (klassikaline),BONIFANTI, 500G",
-        "price": 13.990000000000002,
-        "old_price": 18.99,
-        "image": "https://www.selver.ee/img/800/800/resize/8/0/8009920062787.jpg",
-        "store": "Selver"
-    },
-    {
         "name": "Vaarika ja sidruni püramiidtee silinderkarbis 40pk, LOYD, 80g",
         "price": 5.49,
         "old_price": 6.99,
@@ -760,13 +942,6 @@
         "price": 4.59,
         "old_price": 5.99,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4740507000993.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Preemium martsipani stollen, KUCHENMEISTER, 500 g",
-        "price": 5.789999999999999,
-        "old_price": 6.99,
-        "image": "https://www.selver.ee/img/800/800/resize/5/2/52594000614.jpg",
         "store": "Selver"
     },
     {
@@ -1089,13 +1264,6 @@
         "price": 1.19,
         "old_price": 1.49,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4740171189666.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Metsaseentega ahjupraad, OSKAR, 800 g",
-        "price": 7.99,
-        "old_price": 10.99,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740569013467.jpg",
         "store": "Selver"
     },
     {
@@ -2744,34 +2912,6 @@
         "store": "Selver"
     },
     {
-        "name": "Panettone Pera e Cioccolato – suhkrustatud pirni ja šokolaaditükkidega, BONIFANTI, 1 kg",
-        "price": 25.9,
-        "old_price": 34.9,
-        "image": "https://www.selver.ee/img/800/800/resize/8/0/8009920056076.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Panettone Glassato šokolaaditükkidega ja sarapuupähklikattega, BONIFANTI, 1 kg",
-        "price": 25.9,
-        "old_price": 34.9,
-        "image": "https://www.selver.ee/img/800/800/resize/8/0/8009920056069.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Panettone Classico Glassato sarapuupähklikattega, BONIFANTI, 1 kg",
-        "price": 24.9,
-        "old_price": 29.9,
-        "image": "https://www.selver.ee/img/800/800/resize/8/0/8009920056229.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Panettone Classico Glassato sarapuupähklikattega, BONIFANTI, 750 g",
-        "price": 19.9,
-        "old_price": 29.9,
-        "image": "https://www.selver.ee/img/800/800/resize/8/0/8009920000024.jpg",
-        "store": "Selver"
-    },
-    {
         "name": "Küps Cheddar viskiga (vahas), WYKE FARMS, 100 g",
         "price": 3.59,
         "old_price": 4.49,
@@ -2818,6 +2958,20 @@
         "price": 1.09,
         "old_price": 1.35,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4742581007158.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Pekani trio šokolaadis, KOMMI ASEMEL, 150 g",
+        "price": 6.390000000000001,
+        "old_price": 7.99,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740085315359.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Sussisegu, KOMMI ASEMEL, 40 g",
+        "price": 0.99,
+        "old_price": 1.35,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740085315311.jpg",
         "store": "Selver"
     },
     {
@@ -3014,6 +3168,13 @@
         "price": 1.39,
         "old_price": 1.9899999999999998,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4740036018063.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Kohuke metsmaasika kakaoglasuuris, ALMA, 40 g",
+        "price": 0.35,
+        "old_price": 0.5,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740125639148.jpg",
         "store": "Selver"
     },
     {
@@ -3462,13 +3623,6 @@
         "price": 1.49,
         "old_price": 1.89,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4740046013942.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Delikatessrulaad, TALLEGG, 130 g",
-        "price": 2.19,
-        "old_price": 2.8899999999999997,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740046013959.jpg",
         "store": "Selver"
     },
     {
@@ -3994,6 +4148,13 @@
         "price": 2.9700000000000006,
         "old_price": 3.9699999999999998,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4740012600817.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Piparkoogisüdamed, KALEV, 300 g",
+        "price": 3.87,
+        "old_price": 4.97,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740012600848.jpg",
         "store": "Selver"
     },
     {
@@ -4634,6 +4795,13 @@
         "store": "Selver"
     },
     {
+        "name": "Piparkoogililled, KALEV, 500 g",
+        "price": 4.87,
+        "old_price": 5.97,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740012600541.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Maiuspala pralineekommid talvekollektsioon, KALEV, 200 g",
         "price": 5.77,
         "old_price": 7.970000000000001,
@@ -4715,6 +4883,20 @@
         "price": 5.69,
         "old_price": 7.49,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4740059006078.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Pühadesoov, KOMMI ASEMEL, 700 g",
+        "price": 11.99,
+        "old_price": 15.989999999999998,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740085313447.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Magus - soolased maapähklid kaneeliga, KOMMI ASEMEL, 175 g",
+        "price": 2.69,
+        "old_price": 3.49,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740085313409.jpg",
         "store": "Selver"
     },
     {
@@ -5289,6 +5471,13 @@
         "price": 7.59,
         "old_price": 9.15,
         "image": "https://www.selver.ee/img/800/800/resize/2/1/215000000930.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Klementiin kastis, 2,3 kg",
+        "price": 5.59,
+        "old_price": 6.79,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740608010099.jpg",
         "store": "Selver"
     },
     {
@@ -6006,6 +6195,20 @@
         "store": "Selver"
     },
     {
+        "name": "Tudengi eine extra korvis, GERMUND, 500g",
+        "price": 8.99,
+        "old_price": 11.99,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4742155005580.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Musta ja rohelise tee valik \"Oriental\" kinkekarbis, BASILUR, 115 g",
+        "price": 9.59,
+        "old_price": 12.99,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4792252924659.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Martsipanistollen, KUCHENMEISTER, 200 g",
         "price": 2.49,
         "old_price": 3.49,
@@ -6041,6 +6244,13 @@
         "store": "Selver"
     },
     {
+        "name": "Pähklite segu korvis, GERMUND, 800 g",
+        "price": 16.99,
+        "old_price": 21.990000000000002,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4742155005368.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Piparkoogid punases jõulutoosis, GILLE, 425 g",
         "price": 4.49,
         "old_price": 5.99,
@@ -6052,6 +6262,27 @@
         "price": 2.77,
         "old_price": 3.7700000000000005,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4740012073710.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Klassikalised piparkoogid, KALEV, kg",
+        "price": 7.67,
+        "old_price": 8.97,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740012074335.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Piparkoogid, KALEV, 1 kg",
+        "price": 6.869999999999999,
+        "old_price": 8.57,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740012395232.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Piparkoogid, KALEV, 240 g",
+        "price": 1.77,
+        "old_price": 1.9699999999999998,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740012395164.jpg",
         "store": "Selver"
     },
     {
@@ -8638,13 +8869,6 @@
         "store": "Selver"
     },
     {
-        "name": "Piparkoogimaitseaine, SANTA MARIA, 30 g",
-        "price": 1.19,
-        "old_price": 1.55,
-        "image": "https://www.selver.ee/img/800/800/resize/6/4/6418474118413.jpg",
-        "store": "Selver"
-    },
-    {
         "name": "Jahvatatud ingver, SANTA MARIA, 20 g",
         "price": 0.75,
         "old_price": 0.95,
@@ -9125,6 +9349,13 @@
         "price": 1.9899999999999998,
         "old_price": 2.59,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4740608030219.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Klementiin pakitud, 1,5 kg",
+        "price": 2.49,
+        "old_price": 3.49,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740608010037.jpg",
         "store": "Selver"
     },
     {
@@ -9934,7 +10165,7 @@
     },
     {
         "name": "Vikerforellifilee B-trim, SAARE KALA, kg",
-        "price": 14.990000000000002,
+        "price": 11.99,
         "old_price": 25.989999999999995,
         "image": "https://www.selver.ee/img/800/800/resize/2/7/2702377000000.jpg",
         "store": "Selver"
