@@ -798,6 +798,13 @@
         "store": "Selver"
     },
     {
+        "name": "Viinamari hele seemneteta, SELVER, 500 g",
+        "price": 2.49,
+        "old_price": 3.99,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740608070581.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Rabel lambapiimajuust trühvliga 5 kuud, QUESOS, 150 g",
         "price": 5.99,
         "old_price": 7.49,
@@ -1390,13 +1397,6 @@
         "price": 8.49,
         "old_price": 11.19,
         "image": "https://www.selver.ee/img/800/800/resize/5/2/5200040153253.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Alkoholivaba glögi Pumpkin Spice, BLOSSA, 750 ml",
-        "price": 4.99,
-        "old_price": 6.99,
-        "image": "https://www.selver.ee/img/800/800/resize/6/4/6412700384108.jpg",
         "store": "Selver"
     },
     {
@@ -2027,6 +2027,13 @@
         "price": 3.39,
         "old_price": 3.99,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4740581115170.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "HULGI Sulatatud juust cheddari-tšilli 3tk, ALMA, 3 x 200g",
+        "price": 4.65,
+        "old_price": 5.07,
+        "image": "https://www.selver.ee/img/800/800/resize/2/1/210300004473.jpg",
         "store": "Selver"
     },
     {
@@ -4151,13 +4158,6 @@
         "store": "Selver"
     },
     {
-        "name": "Piparkoogisüdamed, KALEV, 300 g",
-        "price": 3.87,
-        "old_price": 4.97,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740012600848.jpg",
-        "store": "Selver"
-    },
-    {
         "name": "Kommikarp Ferrero, ROCHER, 129 g",
         "price": 10.29,
         "old_price": 12.99,
@@ -4792,13 +4792,6 @@
         "price": 2.99,
         "old_price": 3.6899999999999995,
         "image": "https://www.selver.ee/img/800/800/resize/7/3/7322550038337.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Piparkoogililled, KALEV, 500 g",
-        "price": 4.87,
-        "old_price": 5.97,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740012600541.jpg",
         "store": "Selver"
     },
     {
@@ -5471,13 +5464,6 @@
         "price": 7.59,
         "old_price": 9.15,
         "image": "https://www.selver.ee/img/800/800/resize/2/1/215000000930.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Klementiin kastis, 2,3 kg",
-        "price": 5.59,
-        "old_price": 6.79,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740608010099.jpg",
         "store": "Selver"
     },
     {
@@ -6262,27 +6248,6 @@
         "price": 2.77,
         "old_price": 3.7700000000000005,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4740012073710.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Klassikalised piparkoogid, KALEV, kg",
-        "price": 7.67,
-        "old_price": 8.97,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740012074335.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Piparkoogid, KALEV, 1 kg",
-        "price": 6.869999999999999,
-        "old_price": 8.57,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740012395232.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Piparkoogid, KALEV, 240 g",
-        "price": 1.77,
-        "old_price": 1.9699999999999998,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740012395164.jpg",
         "store": "Selver"
     },
     {
@@ -7175,13 +7140,6 @@
         "store": "Selver"
     },
     {
-        "name": "Kohviuba Arabica Espresso, PAULIG, 1 kg",
-        "price": 13.990000000000002,
-        "old_price": 23.9,
-        "image": "https://www.selver.ee/img/800/800/resize/6/4/6411300171057.jpg",
-        "store": "Selver"
-    },
-    {
         "name": "Täistoit. Kuivsööt steriliseeritud kassidele kanalihaga, PERFECT FIT, 750g",
         "price": 4.29,
         "old_price": 6.289999999999999,
@@ -7784,13 +7742,6 @@
         "store": "Selver"
     },
     {
-        "name": "Kivideta datlid, SEEBERGER, 200 g",
-        "price": 2.69,
-        "old_price": 3.79,
-        "image": "https://www.selver.ee/img/800/800/resize/4/0/4008258252017.jpg",
-        "store": "Selver"
-    },
-    {
         "name": "Tume šokolaad tervete metspähklitega, RITTER SPORT, 100 g",
         "price": 2.75,
         "old_price": 3.39,
@@ -8039,14 +7990,14 @@
         "name": "Greibinektar 55%, GRANINI, 1 L",
         "price": 2.69,
         "old_price": 3.34,
-        "image": "https://www.selver.ee/img/800/800/resize/4/0/4048517627156.jpg",
+        "image": "https://www.selver.ee/img/800/800/resize/4/0/4002160261006.jpg",
         "store": "Selver"
     },
     {
         "name": "Apelsini-mangonektar, GRANINI, 1 L",
         "price": 2.99,
         "old_price": 4.06,
-        "image": "https://www.selver.ee/img/800/800/resize/4/0/4048517627187.jpg",
+        "image": "https://www.selver.ee/img/800/800/resize/4/0/4002160267008.jpg",
         "store": "Selver"
     },
     {
@@ -10189,13 +10140,6 @@
         "price": 3.6899999999999995,
         "old_price": 4.49,
         "image": "https://www.selver.ee/img/800/800/resize/2/7/2700068000001.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Granaatõun, kg",
-        "price": 3.99,
-        "old_price": 4.99,
-        "image": "https://www.selver.ee/img/800/800/resize/2/7/2700039000009.jpg",
         "store": "Selver"
     },
     {
