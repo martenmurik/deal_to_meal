@@ -1,16 +1,16 @@
 [
     {
-        "name": "Kiirnuudlid tomatimaitselised, KNORR, 65 g",
-        "price": 0.59,
-        "old_price": 1.15,
-        "image": "https://www.selver.ee/img/800/800/resize/8/7/8714100750612.jpg",
-        "store": "Selver"
-    },
-    {
         "name": "Light majonees, HELLMANN'S, 405ml",
         "price": 2.39,
         "old_price": 4.89,
         "image": "https://www.selver.ee/img/800/800/resize/8/7/8720182108739.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Kiirnuudlid tomatimaitselised, KNORR, 65 g",
+        "price": 0.59,
+        "old_price": 1.15,
+        "image": "https://www.selver.ee/img/800/800/resize/8/7/8714100750612.jpg",
         "store": "Selver"
     },
     {
@@ -6216,6 +6216,13 @@
         "store": "Selver"
     },
     {
+        "name": "Piparkoogikohuke hõrgu glasuuriga, JÄNKS, 52 g",
+        "price": 0.49,
+        "old_price": 0.6499999999999999,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/47466142.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Gluteenivaba piparkook (vegan), MARTA PAGAR, 300 g",
         "price": 3.6899999999999995,
         "old_price": 4.99,
@@ -6457,7 +6464,7 @@
         "name": "Karastusjook Coca-Cola, COCA-COLA, 200 ml",
         "price": 0.59,
         "old_price": 0.8,
-        "image": "https://www.selver.ee/img/800/800/resize/5/0/5000112615166.jpg",
+        "image": "https://www.selver.ee/img/800/800/resize/5/4/5449000011114.jpg",
         "store": "Selver"
     },
     {
@@ -7990,14 +7997,14 @@
         "name": "Greibinektar 55%, GRANINI, 1 L",
         "price": 2.69,
         "old_price": 3.34,
-        "image": "https://www.selver.ee/img/800/800/resize/4/0/4002160261006.jpg",
+        "image": "https://www.selver.ee/img/800/800/resize/4/0/4048517627156.jpg",
         "store": "Selver"
     },
     {
         "name": "Apelsini-mangonektar, GRANINI, 1 L",
         "price": 2.99,
         "old_price": 4.06,
-        "image": "https://www.selver.ee/img/800/800/resize/4/0/4002160267008.jpg",
+        "image": "https://www.selver.ee/img/800/800/resize/4/0/4048517627187.jpg",
         "store": "Selver"
     },
     {
@@ -8194,13 +8201,6 @@
         "price": 18.99,
         "old_price": 25.9,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4742650000103.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Eestimaine broileripooltiib, TALLEGG, 400 g",
-        "price": 2.19,
-        "old_price": 3.29,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740046004810.jpg",
         "store": "Selver"
     },
     {
@@ -9509,7 +9509,7 @@
         "name": "Gaseeritud vesi sidruni, AURA FRUIT, 1,5 L",
         "price": 1.09,
         "old_price": 1.37,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740098072355.jpg",
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740098082712.jpg",
         "store": "Selver"
     },
     {
@@ -10143,6 +10143,13 @@
         "store": "Selver"
     },
     {
+        "name": "Granaatõun, kg",
+        "price": 3.99,
+        "old_price": 4.99,
+        "image": "https://www.selver.ee/img/800/800/resize/2/7/2700039000009.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Melon kollane, kg",
         "price": 1.89,
         "old_price": 2.59,
@@ -10196,6 +10203,13 @@
         "price": 2.79,
         "old_price": 3.29,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4740669000640.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Eestimaine broileripooltiib, TALLEGG, 400 g",
+        "price": 2.19,
+        "old_price": 3.29,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740046004810.jpg",
         "store": "Selver"
     }
 ]
