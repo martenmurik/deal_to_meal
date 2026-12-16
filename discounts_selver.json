@@ -910,13 +910,6 @@
         "store": "Selver"
     },
     {
-        "name": "Jõuluvana, MERCI, 60 g",
-        "price": 2.15,
-        "old_price": 2.49,
-        "image": "https://www.selver.ee/img/800/800/resize/4/0/4014400920239.jpg",
-        "store": "Selver"
-    },
-    {
         "name": "Karamelline talvetort, PAGARINI, 720 g",
         "price": 11.59,
         "old_price": 16.99,
@@ -4501,6 +4494,13 @@
         "store": "Selver"
     },
     {
+        "name": "Brownie karamelli metspähkli batoon, KALEV, 50 g",
+        "price": 0.77,
+        "old_price": 0.97,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740012600329.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Koorejogurt muah sidruni-juustukoogimaitseline, ALMA, 380 g",
         "price": 1.39,
         "old_price": 1.68,
@@ -7168,6 +7168,13 @@
         "store": "Selver"
     },
     {
+        "name": "Raspberry Lemonade, FENTIMANS, 275 ml",
+        "price": 1.89,
+        "old_price": 2.43,
+        "image": "https://www.selver.ee/img/800/800/resize/5/0/5029396001076.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Proteiinipuding soolakaramelli, FIT, 150 g",
         "price": 1.09,
         "old_price": 1.37,
@@ -8151,14 +8158,14 @@
         "name": "Greibinektar 55%, GRANINI, 1 L",
         "price": 2.69,
         "old_price": 3.34,
-        "image": "https://www.selver.ee/img/800/800/resize/4/0/4002160261006.jpg",
+        "image": "https://www.selver.ee/img/800/800/resize/4/0/4048517627156.jpg",
         "store": "Selver"
     },
     {
         "name": "Apelsini-mangonektar, GRANINI, 1 L",
         "price": 2.99,
         "old_price": 4.06,
-        "image": "https://www.selver.ee/img/800/800/resize/4/0/4002160267008.jpg",
+        "image": "https://www.selver.ee/img/800/800/resize/4/0/4048517627187.jpg",
         "store": "Selver"
     },
     {
