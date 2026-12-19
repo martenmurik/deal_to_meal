@@ -2215,14 +2215,14 @@
         "name": "Täiendsööt täiskasvanud kassidele Hydralife lõhega, PURINA ONE, 50g",
         "price": 0.6499999999999999,
         "old_price": 1.09,
-        "image": "https://www.selver.ee/img/800/800/resize/8/4/8445291535435.jpg",
+        "image": "https://www.selver.ee/img/800/800/resize/0/8/08445291535435.jpg",
         "store": "Selver"
     },
     {
         "name": "Täiendsööt täiskasvanud kassidele Hydralife kanaga, PURINA ONE, 50g",
         "price": 0.6499999999999999,
         "old_price": 1.09,
-        "image": "https://www.selver.ee/img/800/800/resize/8/4/8445291535541.jpg",
+        "image": "https://www.selver.ee/img/800/800/resize/0/8/08445291535541.jpg",
         "store": "Selver"
     },
     {
@@ -3651,13 +3651,6 @@
         "price": 2.09,
         "old_price": 3.6899999999999995,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4740029700036.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Salatikorvikesed, FIRST PRICE, 120 g",
-        "price": 1.9899999999999998,
-        "old_price": 2.55,
-        "image": "https://www.selver.ee/img/800/800/resize/7/3/7311041082393.jpg",
         "store": "Selver"
     },
     {
@@ -6027,6 +6020,13 @@
         "store": "Selver"
     },
     {
+        "name": "Piparkoogikohuke hõrgu glasuuriga, JÄNKS, 52 g",
+        "price": 0.49,
+        "old_price": 0.6499999999999999,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/47466142.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Gluteenivaba piparkook (vegan), MARTA PAGAR, 300 g",
         "price": 3.6899999999999995,
         "old_price": 4.99,
@@ -6352,7 +6352,7 @@
         "name": "Kartulikrõpsud Paprika, PRINGLES, 165 g",
         "price": 2.69,
         "old_price": 3.55,
-        "image": "https://www.selver.ee/img/800/800/resize/5/0/5053990161669.jpg",
+        "image": "https://www.selver.ee/img/800/800/resize/0/5/05053990161669.jpg",
         "store": "Selver"
     },
     {
@@ -7059,7 +7059,7 @@
         "name": "Täistoit. Kuivsööt tubasele kassidele kanalihaga, PERFECT FIT, 750g",
         "price": 4.29,
         "old_price": 6.289999999999999,
-        "image": "https://www.selver.ee/img/800/800/resize/5/9/5900951307751.jpg",
+        "image": "https://www.selver.ee/img/800/800/resize/4/0/4008429088438.jpg",
         "store": "Selver"
     },
     {
@@ -7612,7 +7612,7 @@
         "name": "Täissööt. Kiisueine lambaliha-roheliste ubadega, GOURMET GOLD, 85g",
         "price": 0.59,
         "old_price": 0.95,
-        "image": "https://www.selver.ee/img/800/800/resize/7/6/7613035465695.jpg",
+        "image": "https://www.selver.ee/img/800/800/resize/0/7/07613035465695.jpg",
         "store": "Selver"
     },
     {
@@ -7816,13 +7816,6 @@
         "price": 1.49,
         "old_price": 1.79,
         "image": "https://www.selver.ee/img/800/800/resize/8/0/8002225650147.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Bolognese kaste, FELIX, 490 g",
-        "price": 2.19,
-        "old_price": 2.69,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4750022503091.jpg",
         "store": "Selver"
     },
     {
@@ -8081,7 +8074,7 @@
         "name": "Täiendsööt. Kassi suupiste kanalihaga, DREAMIES, 60g",
         "price": 1.25,
         "old_price": 1.9899999999999998,
-        "image": "https://www.selver.ee/img/800/800/resize/5/9/5998749130834.jpg",
+        "image": "https://www.selver.ee/img/800/800/resize/4/0/4008429037894.jpg",
         "store": "Selver"
     },
     {
@@ -8466,14 +8459,14 @@
         "name": "Täissööt. Kassikonserv tuunikalapasteet, GOURMET GOLD, 85g",
         "price": 0.59,
         "old_price": 0.95,
-        "image": "https://www.selver.ee/img/800/800/resize/7/6/7613031808649.jpg",
+        "image": "https://www.selver.ee/img/800/800/resize/0/7/07613031808649.jpg",
         "store": "Selver"
     },
     {
         "name": "Täissööt. Kassikonserv kanapasteet, GOURMET GOLD, 85g",
         "price": 0.59,
         "old_price": 0.95,
-        "image": "https://www.selver.ee/img/800/800/resize/7/6/7613031806171.jpg",
+        "image": "https://www.selver.ee/img/800/800/resize/0/7/07613031806171.jpg",
         "store": "Selver"
     },
     {
@@ -8487,7 +8480,7 @@
         "name": "Täissööt. Kassikonserv loomalihapasteet, GOURMET GOLD, 85g",
         "price": 0.59,
         "old_price": 0.95,
-        "image": "https://www.selver.ee/img/800/800/resize/7/6/7613033776281.jpg",
+        "image": "https://www.selver.ee/img/800/800/resize/0/7/07613033776281.jpg",
         "store": "Selver"
     },
     {
@@ -8529,7 +8522,7 @@
         "name": "Küüslaugu salsa, SANTA MARIA, 230 g",
         "price": 2.59,
         "old_price": 3.29,
-        "image": "https://www.selver.ee/img/800/800/resize/7/3/7311312000989.jpg",
+        "image": "https://www.selver.ee/img/800/800/resize/0/7/07311312000989.jpg",
         "store": "Selver"
     },
     {
@@ -8613,7 +8606,7 @@
         "name": "Roheline purutee Gunpowder, TWININGS, 100 g",
         "price": 5.1899999999999995,
         "old_price": 6.390000000000001,
-        "image": "https://www.selver.ee/img/800/800/resize/7/0/70177029784.jpg",
+        "image": "https://www.selver.ee/img/800/800/resize/0/0/0070177029784.jpg",
         "store": "Selver"
     },
     {
@@ -9593,7 +9586,7 @@
         "name": "Gaseerimata sidruni-laimimaitseline vesi, VICHY FRESH, 1,5 L",
         "price": 1.09,
         "old_price": 1.37,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4770349231484.jpg",
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740019112726.jpg",
         "store": "Selver"
     },
     {
@@ -9796,7 +9789,7 @@
         "name": "Kassiliiv, CATSAN, 10 l",
         "price": 6.59,
         "old_price": 8.32,
-        "image": "https://www.selver.ee/img/800/800/resize/5/0/5000166010641.jpg",
+        "image": "https://www.selver.ee/img/800/800/resize/4/0/4008429694608.jpg",
         "store": "Selver"
     },
     {
@@ -9919,13 +9912,6 @@
         "store": "Selver"
     },
     {
-        "name": "Vikerforellifilee B-trim, SAARE KALA, kg",
-        "price": 14.990000000000002,
-        "old_price": 25.989999999999995,
-        "image": "https://www.selver.ee/img/800/800/resize/2/7/2702377000000.jpg",
-        "store": "Selver"
-    },
-    {
         "name": "Õun Golden, kg",
         "price": 1.89,
         "old_price": 2.8899999999999997,
@@ -10042,6 +10028,20 @@
         "price": 29.99,
         "old_price": 34.9,
         "image": "https://www.selver.ee/img/800/800/resize/8/7/8718963184552.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Vikerforellifilee B-trim, SAARE KALA, kg",
+        "price": 14.990000000000002,
+        "old_price": 25.989999999999995,
+        "image": "https://www.selver.ee/img/800/800/resize/2/7/2702377000000.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Bolognese kaste, FELIX, 490 g",
+        "price": 2.19,
+        "old_price": 2.69,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4750022503091.jpg",
         "store": "Selver"
     }
 ]
