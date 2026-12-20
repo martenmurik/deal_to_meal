@@ -3416,13 +3416,6 @@
         "store": "Selver"
     },
     {
-        "name": "Perehakklihasegu, RAKVERE, 300g",
-        "price": 1.49,
-        "old_price": 2.59,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740003014920.jpg",
-        "store": "Selver"
-    },
-    {
         "name": "Jogurtimaius virsiku, ALMA, 200 g",
         "price": 0.99,
         "old_price": 1.27,
@@ -7819,6 +7812,13 @@
         "store": "Selver"
     },
     {
+        "name": "Bolognese kaste, FELIX, 490 g",
+        "price": 2.19,
+        "old_price": 2.69,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4750022503091.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Kiievi kotlet, SELVERI KÖÖK, 280 g",
         "price": 4.99,
         "old_price": 5.85,
@@ -9912,6 +9912,13 @@
         "store": "Selver"
     },
     {
+        "name": "Vikerforellifilee B-trim, SAARE KALA, kg",
+        "price": 14.990000000000002,
+        "old_price": 25.989999999999995,
+        "image": "https://www.selver.ee/img/800/800/resize/2/7/2702377000000.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Õun Golden, kg",
         "price": 1.89,
         "old_price": 2.8899999999999997,
@@ -10031,17 +10038,10 @@
         "store": "Selver"
     },
     {
-        "name": "Vikerforellifilee B-trim, SAARE KALA, kg",
-        "price": 14.990000000000002,
-        "old_price": 25.989999999999995,
-        "image": "https://www.selver.ee/img/800/800/resize/2/7/2702377000000.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Bolognese kaste, FELIX, 490 g",
-        "price": 2.19,
-        "old_price": 2.69,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4750022503091.jpg",
+        "name": "Perehakklihasegu, RAKVERE, 300g",
+        "price": 1.49,
+        "old_price": 2.59,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740003014920.jpg",
         "store": "Selver"
     }
 ]
