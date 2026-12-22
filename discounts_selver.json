@@ -1,5 +1,12 @@
 [
     {
+        "name": "Majonees Original, HELLMANN'S, 855 ml",
+        "price": 3.99,
+        "old_price": 7.99,
+        "image": "https://www.selver.ee/img/800/800/resize/8/7/8720182112644.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Karboniseeritud looduslik mineraalvesi 6-pakk, BORJOMI, 6 x 1 L",
         "price": 12.49,
         "old_price": 14.990000000000002,
@@ -14,10 +21,24 @@
         "store": "Selver"
     },
     {
-        "name": "Salatimix lilledega, 100 g",
-        "price": 1.9899999999999998,
-        "old_price": 2.99,
-        "image": "https://www.selver.ee/img/800/800/resize/8/7/8719326030654.jpg",
+        "name": "Mahedamaitseline ketšup, HELLMANN'S, 477 g",
+        "price": 2.29,
+        "old_price": 3.29,
+        "image": "https://www.selver.ee/img/800/800/resize/8/7/8721317739477.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Pasta Carbonara juustu-koore kastmes, KNORR, 55 g",
+        "price": 1.39,
+        "old_price": 2.29,
+        "image": "https://www.selver.ee/img/800/800/resize/8/5/8584057005369.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Deli majonees, HELLMANN'S, 430 g",
+        "price": 2.99,
+        "old_price": 5.789999999999999,
+        "image": "https://www.selver.ee/img/800/800/resize/8/7/8721317711008.jpg",
         "store": "Selver"
     },
     {
@@ -25,6 +46,20 @@
         "price": 2.69,
         "old_price": 3.09,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4747004000273.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Kanarisotto, BLÅ BAND, 172 g",
+        "price": 2.8899999999999997,
+        "old_price": 3.6899999999999995,
+        "image": "https://www.selver.ee/img/800/800/resize/7/3/7322550035978.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Pajaroog Mehhiko, BLÅ BAND, 188 g",
+        "price": 2.79,
+        "old_price": 3.49,
+        "image": "https://www.selver.ee/img/800/800/resize/7/3/7322550038320.jpg",
         "store": "Selver"
     },
     {
@@ -644,6 +679,13 @@
         "store": "Selver"
     },
     {
+        "name": "Dijon sinep, REINE DE DIJON, 200 g",
+        "price": 2.79,
+        "old_price": 3.1399999999999997,
+        "image": "https://www.selver.ee/img/800/800/resize/3/5/3563490017516.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Pitsa Margherita Numero Uno, ITALPIZZA, 410 g",
         "price": 4.59,
         "old_price": 5.49,
@@ -749,6 +791,34 @@
         "store": "Selver"
     },
     {
+        "name": "Kartulikrõpsud vaarikamaitseline, NUBLIK, 110g",
+        "price": 1.9899999999999998,
+        "old_price": 2.69,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4742024888061.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Kartulikrõpsud tšillimaitseline, NUBLIK, 110g",
+        "price": 1.9899999999999998,
+        "old_price": 2.69,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4742024888023.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Kartulikrõpsud juustumaitseline, NUBLIK, 110g",
+        "price": 1.9899999999999998,
+        "old_price": 2.69,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4742024888047.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Kartulikrõpsud hapukoore- ja sibulamaitseline, NUBLIK, 110g",
+        "price": 1.9899999999999998,
+        "old_price": 2.69,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4742024888009.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Talvemix, kummikommid, HARIBO, 80g",
         "price": 1.39,
         "old_price": 2.39,
@@ -760,6 +830,13 @@
         "price": 5.99,
         "old_price": 7.49,
         "image": "https://www.selver.ee/img/800/800/resize/8/4/8420197005886.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Talvetort pohlakreemi ja karamelliga, SELVERI KÖÖK, 870 g",
+        "price": 9.99,
+        "old_price": 12.900000000000002,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740581115569.jpg",
         "store": "Selver"
     },
     {
@@ -1155,13 +1232,6 @@
         "store": "Selver"
     },
     {
-        "name": "Klassikalised ahjuvorstid suitsusoolaga, MAKS&MOORITS, 400 g",
-        "price": 2.69,
-        "old_price": 3.6899999999999995,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740171177823.jpg",
-        "store": "Selver"
-    },
-    {
         "name": "Verivorst maasuitsulihaga, MAKS&MOORITS, 360 g",
         "price": 1.5899999999999999,
         "old_price": 1.9899999999999998,
@@ -1225,6 +1295,13 @@
         "store": "Selver"
     },
     {
+        "name": "Rummi-rosina koorejäätis, BALBIINO, 270g",
+        "price": 3.39,
+        "old_price": 4.59,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740188020594.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Pere lihapallid, RAKVERE, 800 g",
         "price": 3.99,
         "old_price": 5.1899999999999995,
@@ -1257,20 +1334,6 @@
         "price": 4.99,
         "old_price": 6.19,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4744021010278.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Khidri datlid, JOMARA, 150 g",
-        "price": 5.789999999999999,
-        "old_price": 6.65,
-        "image": "https://www.selver.ee/img/800/800/resize/6/2/6291107387734.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Segai datlid, JOMARA, 150 g",
-        "price": 5.789999999999999,
-        "old_price": 6.65,
-        "image": "https://www.selver.ee/img/800/800/resize/6/2/6291107388885.jpg",
         "store": "Selver"
     },
     {
@@ -1358,13 +1421,6 @@
         "store": "Selver"
     },
     {
-        "name": "Till taldrikul, GRÜNE FEE, 25 g",
-        "price": 1.39,
-        "old_price": 1.79,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4741116000596.jpg",
-        "store": "Selver"
-    },
-    {
         "name": "Minikurk bruto 330g, FELIX, neto 190 g",
         "price": 2.49,
         "old_price": 2.95,
@@ -1376,6 +1432,13 @@
         "price": 2.59,
         "old_price": 2.99,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4740029700272.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Porgandi püreesupp ingveriga, SELVERI KÖÖK, 350 g",
+        "price": 2.99,
+        "old_price": 3.6899999999999995,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740581115194.jpg",
         "store": "Selver"
     },
     {
@@ -1540,6 +1603,13 @@
         "store": "Selver"
     },
     {
+        "name": "Alkoholivaba kihisev puuviljajook (õuna-maasika), PAW PATROL, 750 ml",
+        "price": 2.99,
+        "old_price": 3.99,
+        "image": "https://www.selver.ee/img/800/800/resize/5/9/5998818566700.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Kiirnuudlid vürtsikas kana-juustumaitseline, OYAKATA, 97g",
         "price": 1.69,
         "old_price": 2.15,
@@ -1558,6 +1628,27 @@
         "price": 2.49,
         "old_price": 2.8899999999999997,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4740029700296.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Maisikrõpsud Hot Corn, DORITOS, 90 g",
+        "price": 1.49,
+        "old_price": 2.09,
+        "image": "https://www.selver.ee/img/800/800/resize/5/9/5900259142078.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Varsseller kiles, 450 g",
+        "price": 1.5899999999999999,
+        "old_price": 2.19,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4779040340396.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Rooma salat pakitud, 1 tk",
+        "price": 1.9899999999999998,
+        "old_price": 2.99,
+        "image": "https://www.selver.ee/img/800/800/resize/8/4/8436006180613.jpg",
         "store": "Selver"
     },
     {
@@ -1624,10 +1715,24 @@
         "store": "Selver"
     },
     {
+        "name": "Churro (silmusekujuline), FARM FRITES, 500 g",
+        "price": 2.59,
+        "old_price": 3.49,
+        "image": "https://www.selver.ee/img/800/800/resize/8/7/8710679030193.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Ökoloogiline Lasanje veiselihaga 7+, PÕNN, 130g",
         "price": 1.79,
         "old_price": 2.29,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4740073003428.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Saaremaa või, laktoosivaba, MO SAAREMAA, 200 g",
+        "price": 1.69,
+        "old_price": 2.49,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740153040046.jpg",
         "store": "Selver"
     },
     {
@@ -1708,6 +1813,13 @@
         "store": "Selver"
     },
     {
+        "name": "Ordu täissuitsuvorst küüslauguga, NÕO, 250 g",
+        "price": 2.99,
+        "old_price": 4.79,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740574090255.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Šokolaadibatoon Crispy Twins, DUMLE, 40g",
         "price": 0.89,
         "old_price": 1.29,
@@ -1785,10 +1897,10 @@
         "store": "Selver"
     },
     {
-        "name": "Kommikarp Elegant, ROSHEN, 145 g",
-        "price": 2.99,
-        "old_price": 4.69,
-        "image": "https://www.selver.ee/img/800/800/resize/4/8/4823077611933.jpg",
+        "name": "Šokolaadikommide Assortii Chocolateria, ROSHEN, 194 g",
+        "price": 4.99,
+        "old_price": 6.99,
+        "image": "https://www.selver.ee/img/800/800/resize/4/8/4823077624285.jpg",
         "store": "Selver"
     },
     {
@@ -1918,24 +2030,10 @@
         "store": "Selver"
     },
     {
-        "name": "Päikesekuivatatud tomatitega kanasalat, SELVERI KÖÖK, 250 g",
-        "price": 3.09,
-        "old_price": 3.79,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740581115026.jpg",
-        "store": "Selver"
-    },
-    {
         "name": "Kasukas, SELVERI KÖÖK, 350 g",
         "price": 2.99,
         "old_price": 3.89,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4740581114906.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Deli majonees, HELLMANN'S, 430 g",
-        "price": 2.99,
-        "old_price": 5.789999999999999,
-        "image": "https://www.selver.ee/img/800/800/resize/8/7/8721317711008.jpg",
         "store": "Selver"
     },
     {
@@ -1960,17 +2058,10 @@
         "store": "Selver"
     },
     {
-        "name": "Parma singi närimiskont koertele M, MOORER, 2tk",
+        "name": "Naturaalne Parma singi närimiskoot koertele, MOORER, 1 tk",
         "price": 2.29,
         "old_price": 2.73,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4745011012425.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Marineeritud sibulad peedipulbriga, EESTI AND, 450 g",
-        "price": 2.29,
-        "old_price": 2.79,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4742798000430.jpg",
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4745010339042.jpg",
         "store": "Selver"
     },
     {
@@ -2020,27 +2111,6 @@
         "price": 1.19,
         "old_price": 1.65,
         "image": "https://www.selver.ee/img/800/800/resize/5/9/5901384510633.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Kummikommid Käpapatrull, MINI PIXI, 80g",
-        "price": 1.39,
-        "old_price": 1.79,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4751048102176.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Kummikommid Käsna Kalle, MINI PIXI, 80g",
-        "price": 1.39,
-        "old_price": 1.79,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4751048102183.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Mahedamaitseline ketšup, HELLMANN'S, 477 g",
-        "price": 2.29,
-        "old_price": 3.29,
-        "image": "https://www.selver.ee/img/800/800/resize/8/7/8721317739477.jpg",
         "store": "Selver"
     },
     {
@@ -2282,13 +2352,6 @@
         "store": "Selver"
     },
     {
-        "name": "Ravioolid suitsutatud keedusingi ja Robiola juustuga, laktoosivabad, NONNA RINA, 250 g",
-        "price": 3.29,
-        "old_price": 4.99,
-        "image": "https://www.selver.ee/img/800/800/resize/8/0/8000889100688.jpg",
-        "store": "Selver"
-    },
-    {
         "name": "Gaseeritud kookosvesi Pear, , 320 ml",
         "price": 1.49,
         "old_price": 1.9899999999999998,
@@ -2303,10 +2366,10 @@
         "store": "Selver"
     },
     {
-        "name": "Party Mix kassimaiused Ocean lõhe, süsika ja forelli maitsega, FELIX, 60 g",
-        "price": 1.07,
-        "old_price": 1.78,
-        "image": "https://www.selver.ee/img/800/800/resize/7/6/7613287631435.jpg",
+        "name": "Le Pistache jäätis, MAGNUM, 311 g",
+        "price": 5.59,
+        "old_price": 6.19,
+        "image": "https://www.selver.ee/img/800/800/resize/8/7/8721274813999.jpg",
         "store": "Selver"
     },
     {
@@ -2457,10 +2520,17 @@
         "store": "Selver"
     },
     {
-        "name": "Piimašokolaad Daim, MILKA, 90g",
-        "price": 2.25,
-        "old_price": 2.99,
-        "image": "https://www.selver.ee/img/800/800/resize/7/6/7622202355172.jpg",
+        "name": "Miniburgerite valik, SELVERI KÖÖK, 400 g",
+        "price": 5.99,
+        "old_price": 7.99,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740581114913.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Oliivid küüslauguga, GESTUS, 180 g neto",
+        "price": 2.79,
+        "old_price": 3.39,
+        "image": "https://www.selver.ee/img/800/800/resize/5/7/5701410415754.jpg",
         "store": "Selver"
     },
     {
@@ -2506,10 +2576,10 @@
         "store": "Selver"
     },
     {
-        "name": "Forellisupp, SELVERI KÖÖK, 350 g",
-        "price": 3.1900000000000004,
-        "old_price": 3.89,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740581114524.jpg",
+        "name": "Magushapu kana riisiga, SELVERI KÖÖK, 350 g",
+        "price": 2.99,
+        "old_price": 3.59,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740581114579.jpg",
         "store": "Selver"
     },
     {
@@ -2524,6 +2594,13 @@
         "price": 2.99,
         "old_price": 3.85,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4740046013751.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Kirss-ploomtomat, 500g",
+        "price": 2.99,
+        "old_price": 4.99,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740660011010.jpg",
         "store": "Selver"
     },
     {
@@ -2604,6 +2681,13 @@
         "store": "Selver"
     },
     {
+        "name": "Mini lavash, EESTI PAGAR, 120 g",
+        "price": 0.99,
+        "old_price": 1.19,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740086032484.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Classic Lavash, EESTI PAGAR, 120 g",
         "price": 0.99,
         "old_price": 1.19,
@@ -2678,6 +2762,13 @@
         "price": 0.35,
         "old_price": 0.5,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4740125639155.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Täistera digestive küpsis, PALLY, 400 g",
+        "price": 1.69,
+        "old_price": 2.09,
+        "image": "https://www.selver.ee/img/800/800/resize/8/7/8710736790046.jpg",
         "store": "Selver"
     },
     {
@@ -2933,13 +3024,6 @@
         "store": "Selver"
     },
     {
-        "name": "Ploomi ahjukook martsipaniga, SELVERI KÖÖK, 480g",
-        "price": 4.99,
-        "old_price": 6.390000000000001,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740581114371.jpg",
-        "store": "Selver"
-    },
-    {
         "name": "Passionikuubikud, PÄHKLINÄPP, 85 g",
         "price": 1.65,
         "old_price": 2.02,
@@ -2982,10 +3066,10 @@
         "store": "Selver"
     },
     {
-        "name": "Singi-juustu ciabatta, SELVERI KÖÖK, 155 g",
-        "price": 2.59,
-        "old_price": 3.1900000000000004,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740581114180.jpg",
+        "name": "BBQ-kana baguette, SELVERI KÖÖK, 190 g",
+        "price": 2.99,
+        "old_price": 3.6899999999999995,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740581114173.jpg",
         "store": "Selver"
     },
     {
@@ -3059,6 +3143,13 @@
         "store": "Selver"
     },
     {
+        "name": "Kaneelirulli-juustutort, GUSTAV, 680 g",
+        "price": 12.99,
+        "old_price": 14.990000000000002,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4745091321974.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Karboniseeritud passionimaitseline jook, HEAVENLY, 330 ml",
         "price": 1.19,
         "old_price": 1.51,
@@ -3126,13 +3217,6 @@
         "price": 1.9899999999999998,
         "old_price": 2.69,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4745010449109.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Lapimaa juust, JUUSTOPORTTI, 140 g",
-        "price": 2.99,
-        "old_price": 3.99,
-        "image": "https://www.selver.ee/img/800/800/resize/6/4/6408651016823.jpg",
         "store": "Selver"
     },
     {
@@ -3339,6 +3423,20 @@
         "store": "Selver"
     },
     {
+        "name": "Limonaad Pineapple, ØRN CRAFT, 330 ml",
+        "price": 0.99,
+        "old_price": 1.31,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740051001767.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Limonaad Lemon, ØRN CRAFT, 330 ml",
+        "price": 0.99,
+        "old_price": 1.31,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740051001781.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Ketšup original, HEINZ, 1 kg",
         "price": 3.49,
         "old_price": 6.69,
@@ -3388,10 +3486,10 @@
         "store": "Selver"
     },
     {
-        "name": "Perehakklihasegu, RAKVERE, 300g",
-        "price": 1.49,
-        "old_price": 2.59,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740003014920.jpg",
+        "name": "Hummus kikerhernekrõpsudega, RIBELLA, 130 g",
+        "price": 1.79,
+        "old_price": 2.12,
+        "image": "https://www.selver.ee/img/800/800/resize/8/6/8606011896414.jpg",
         "store": "Selver"
     },
     {
@@ -3451,6 +3549,13 @@
         "store": "Selver"
     },
     {
+        "name": "Forellimari suitsumaitseline, HÄÄMEKK, 100 g",
+        "price": 8.99,
+        "old_price": 10.99,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4745010109157.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Pehme kuivatatud mango, MYSNACK, 80 g",
         "price": 2.6500000000000004,
         "old_price": 3.55,
@@ -3504,34 +3609,6 @@
         "price": 1.29,
         "old_price": 1.49,
         "image": "https://www.selver.ee/img/800/800/resize/8/4/8410261627632.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Täiendsööt. Kassimaius FELIX Deli Moments lõhe 4x10g, FELIX,",
-        "price": 1.19,
-        "old_price": 1.9899999999999998,
-        "image": "https://www.selver.ee/img/800/800/resize/0/8/08445291538115.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Täiendsööt. Kassimaius FELIX Deli Moments kana 4x10g, FELIX,",
-        "price": 1.19,
-        "old_price": 1.9899999999999998,
-        "image": "https://www.selver.ee/img/800/800/resize/0/8/08445291532731.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Täiendsööt. Kiisusupp Kalavalik kastmes (tursk, tuunikala, atlandi merilest)6x48g, FELIX,",
-        "price": 1.82,
-        "old_price": 3.04,
-        "image": "https://www.selver.ee/img/800/800/resize/0/8/08445290290373.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Täiendsööt. Kiisusupp Lihavalik kastmes (veis, kana, lammas)6x48g, FELIX,",
-        "price": 1.82,
-        "old_price": 3.04,
-        "image": "https://www.selver.ee/img/800/800/resize/0/8/08445290290359.jpg",
         "store": "Selver"
     },
     {
@@ -3682,6 +3759,13 @@
         "store": "Selver"
     },
     {
+        "name": "Dijoni sinep, FIRST PRICE, 370 g",
+        "price": 1.9899999999999998,
+        "old_price": 2.69,
+        "image": "https://www.selver.ee/img/800/800/resize/7/3/7311041074312.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Kondenspiim klassikaline magustatud, BALTIKA, 290 g",
         "price": 1.79,
         "old_price": 2.53,
@@ -3798,6 +3882,20 @@
         "price": 1.9899999999999998,
         "old_price": 2.75,
         "image": "https://www.selver.ee/img/800/800/resize/8/7/8711000496343.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Must kaaviar Original Blue, CLASSIC SELECTION, 100 g",
+        "price": 79.99,
+        "old_price": 94.9,
+        "image": "https://www.selver.ee/img/800/800/resize/8/0/8008693009142.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Laktoosivaba melon-virsik-passioni-koorejäätis, BALBIINO, 480 g",
+        "price": 3.6899999999999995,
+        "old_price": 5.68,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740188012926.jpg",
         "store": "Selver"
     },
     {
@@ -4256,6 +4354,13 @@
         "store": "Selver"
     },
     {
+        "name": "Kodune pärmitaigen 2x300g, HÄRMAVILI, 600 g",
+        "price": 3.1900000000000004,
+        "old_price": 3.75,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740188012865.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Limonaad vaarika-rabarberi maitsega, HEAVENLY, 330 ml",
         "price": 1.19,
         "old_price": 1.51,
@@ -4291,6 +4396,27 @@
         "store": "Selver"
     },
     {
+        "name": "Kartuli-kanasalat, SELVERI KÖÖK, 200 g",
+        "price": 1.5899999999999999,
+        "old_price": 1.9899999999999998,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740581113350.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Vaarika-banaani-mustasõstra smuutisegu, PAI, 300 g",
+        "price": 2.39,
+        "old_price": 3.79,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740188012858.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Ananassi-mango-spinati smuutisegu, PAI, 300 g",
+        "price": 1.9899999999999998,
+        "old_price": 3.24,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740188012841.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Koorejogurt muah sidruni-juustukoogimaitseline, ALMA, 380 g",
         "price": 1.39,
         "old_price": 1.68,
@@ -4305,17 +4431,10 @@
         "store": "Selver"
     },
     {
-        "name": "Redise võrsed, VÄIKE MAHETALU, 1tk",
-        "price": 2.79,
-        "old_price": 3.59,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4742023130628.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Pudelkõrvits, kg",
-        "price": 1.49,
-        "old_price": 1.79,
-        "image": "https://www.selver.ee/img/800/800/resize/2/7/2711611000003.jpg",
+        "name": "Teraline sinep, REINE DE DIJON, 350 g",
+        "price": 3.29,
+        "old_price": 3.85,
+        "image": "https://www.selver.ee/img/800/800/resize/3/5/3563490017233.jpg",
         "store": "Selver"
     },
     {
@@ -4368,6 +4487,13 @@
         "store": "Selver"
     },
     {
+        "name": "Must rukkileib viilutatud, EESTI PAGAR, 390 g",
+        "price": 0.99,
+        "old_price": 1.15,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740086012196.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "HULGI Mandlijook magustamata 8tk, ALPRO, 8 x 1 l",
         "price": 18,
         "old_price": 20.72,
@@ -4403,24 +4529,10 @@
         "store": "Selver"
     },
     {
-        "name": "Kapsasalat kurkumiga, EESTI AND, 450 g",
-        "price": 2.19,
-        "old_price": 2.59,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4742798000379.jpg",
-        "store": "Selver"
-    },
-    {
         "name": "Farfalle lipsuke 3-värvilised makaronid, PANZANI, 500 g",
         "price": 1.85,
         "old_price": 2.59,
         "image": "https://www.selver.ee/img/800/800/resize/3/0/3038351569805.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Kartuli hakklihavorm, SELVERI KÖÖK, 300 g",
-        "price": 3.49,
-        "old_price": 4.19,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740581113077.jpg",
         "store": "Selver"
     },
     {
@@ -4463,13 +4575,6 @@
         "price": 11.99,
         "old_price": 15.29,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4740357999898.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Almond mini multipakk 6 x 55ml, MAGNUM, 266 g",
-        "price": 3.99,
-        "old_price": 5.49,
-        "image": "https://www.selver.ee/img/800/800/resize/8/7/8711327611924.jpg",
         "store": "Selver"
     },
     {
@@ -4529,6 +4634,13 @@
         "store": "Selver"
     },
     {
+        "name": "Alkoholivaba kihisev puuviljajook, SANTA CLAUS, 750 ml",
+        "price": 2.59,
+        "old_price": 3.99,
+        "image": "https://www.selver.ee/img/800/800/resize/5/9/5998818567493.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Röövikud, hapud kummikommid, HARIBO, 160 g",
         "price": 1.89,
         "old_price": 2.35,
@@ -4547,6 +4659,27 @@
         "price": 0.59,
         "old_price": 0.95,
         "image": "https://www.selver.ee/img/800/800/resize/8/4/8445290502636.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Ekstra väärisoliiviõli filtreerimata, COSTA D'ORO, 500 ml",
+        "price": 5.99,
+        "old_price": 9.49,
+        "image": "https://www.selver.ee/img/800/800/resize/8/0/8007270700410.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Vannamei krevetid 40/50, toored, koorimata, sulatatud, KALURI, kg",
+        "price": 11.99,
+        "old_price": 15.989999999999998,
+        "image": "https://www.selver.ee/img/800/800/resize/2/7/2714687000007.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Šampiljonipüree kiirsupp, KNORR, 15g",
+        "price": 0.49,
+        "old_price": 0.79,
+        "image": "https://www.selver.ee/img/800/800/resize/8/7/8712100868214.jpg",
         "store": "Selver"
     },
     {
@@ -4575,6 +4708,13 @@
         "price": 4.29,
         "old_price": 4.87,
         "image": "https://www.selver.ee/img/800/800/resize/8/8/8851978918123.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Suur seapraad, MAKS&MOORITS, kg",
+        "price": 5.789999999999999,
+        "old_price": 8.69,
+        "image": "https://www.selver.ee/img/800/800/resize/2/3/2317144300001.jpg",
         "store": "Selver"
     },
     {
@@ -4610,13 +4750,6 @@
         "price": 1.89,
         "old_price": 2.39,
         "image": "https://www.selver.ee/img/800/800/resize/4/0/4001686322901.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Maiuspala pralineekommid talvekollektsioon, KALEV, 200 g",
-        "price": 5.77,
-        "old_price": 7.970000000000001,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740012600503.jpg",
         "store": "Selver"
     },
     {
@@ -4725,13 +4858,6 @@
         "store": "Selver"
     },
     {
-        "name": "Klassikaline verikäkk viilutatud, MAKS&MOORITS, 340 g",
-        "price": 1.49,
-        "old_price": 1.89,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740171189987.jpg",
-        "store": "Selver"
-    },
-    {
         "name": "Kuivatatud mango viilud, PÄHKLINÄPP, 200g",
         "price": 3.29,
         "old_price": 4.06,
@@ -4771,6 +4897,13 @@
         "price": 3.6,
         "old_price": 3.87,
         "image": "https://www.selver.ee/img/800/800/resize/0/2/0210100001351.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Kokteilijäätis, Vanillimaitseline koorejäätis, BALBIINO, 480 g",
+        "price": 2.59,
+        "old_price": 4.06,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740188012599.jpg",
         "store": "Selver"
     },
     {
@@ -4893,6 +5026,13 @@
         "store": "Selver"
     },
     {
+        "name": "Sibulamaitseline kartulikrõps, LAY'S, 130 g",
+        "price": 1.79,
+        "old_price": 2.69,
+        "image": "https://www.selver.ee/img/800/800/resize/5/9/5900259128898.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Maksapasteet lahtine, SELVERI KÖÖK, kg",
         "price": 7.69,
         "old_price": 9.99,
@@ -4970,31 +5110,10 @@
         "store": "Selver"
     },
     {
-        "name": "O´gurt kaeradessert mango laktoosivaba, FRIENDLY VIKING´S, 350 g",
-        "price": 1.9899999999999998,
-        "old_price": 2.63,
-        "image": "https://www.selver.ee/img/800/800/resize/6/4/6408659991146.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "O´gurt kaeradessert vanilje laktoosivaba, FRIENDLY VIKING´S, 350 g",
-        "price": 1.9899999999999998,
-        "old_price": 2.63,
-        "image": "https://www.selver.ee/img/800/800/resize/6/4/6408659991160.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Ploomtomat kollane karbis, 500g",
-        "price": 3.79,
-        "old_price": 4.59,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4779017030299.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Võru või 82%, VALIO, 200 g",
-        "price": 1.49,
-        "old_price": 2.39,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740553699783.jpg",
+        "name": "Hirveliha äkis metsaseentega (vajab külma), LINNAMÄE LIHATÖÖSTUS, 110 g",
+        "price": 4.49,
+        "old_price": 6.09,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740618007454.jpg",
         "store": "Selver"
     },
     {
@@ -5054,13 +5173,6 @@
         "store": "Selver"
     },
     {
-        "name": "Juustuvorst 77,7%, MAKS&MOORITS, 350 g",
-        "price": 2.39,
-        "old_price": 3.1900000000000004,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740171084428.jpg",
-        "store": "Selver"
-    },
-    {
         "name": "Täistoit. Eine koerale veise ja maksaga, CESAR, 150g",
         "price": 1.19,
         "old_price": 1.79,
@@ -5103,6 +5215,13 @@
         "store": "Selver"
     },
     {
+        "name": "Tüümian suures potis, 1 tk",
+        "price": 2.49,
+        "old_price": 2.99,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740669040752.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Kohvioad Qualita Oro Dark Roast, LAVAZZA, 1kg",
         "price": 18.99,
         "old_price": 34.99,
@@ -5131,24 +5250,10 @@
         "store": "Selver"
     },
     {
-        "name": "Mahe rohumaaveise sisefilee steik (laagertatud), LIIVIMAA LIHAVEIS, 240 g",
-        "price": 16.99,
-        "old_price": 21.489999999999995,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740456009078.jpg",
-        "store": "Selver"
-    },
-    {
         "name": "HULGI Suitsusardell 2tk, RANNAROOTSI, 2 x 500g",
         "price": 4.5,
         "old_price": 4.78,
         "image": "https://www.selver.ee/img/800/800/resize/0/2/0210100000989.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Juust Gouda viilutatud, EPIIM, 400 g",
-        "price": 2.59,
-        "old_price": 4.99,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740142005384.jpg",
         "store": "Selver"
     },
     {
@@ -5432,6 +5537,13 @@
         "store": "Selver"
     },
     {
+        "name": "Miniverikäkk, RANNAROOTSI, 250 g",
+        "price": 1.29,
+        "old_price": 2.19,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740296012917.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Babybel juusturattakesed, BEL, 60 g",
         "price": 1.9899999999999998,
         "old_price": 2.5,
@@ -5509,10 +5621,24 @@
         "store": "Selver"
     },
     {
+        "name": "Või 82%, ALMA, 200 g",
+        "price": 1.39,
+        "old_price": 2.39,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740553699837.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Maisipallid juustumaitselised Nacho, TAFFEL, 165g",
         "price": 2.27,
         "old_price": 2.9700000000000006,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4750024002851.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Kikerhernehummus pikantne, RIBELLA, 200 g",
+        "price": 1.79,
+        "old_price": 2.12,
+        "image": "https://www.selver.ee/img/800/800/resize/8/6/8606011898234.jpg",
         "store": "Selver"
     },
     {
@@ -5530,10 +5656,17 @@
         "store": "Selver"
     },
     {
-        "name": "Täidetud pannkoogid kohupiimaga, SELVERI KÖÖK, 200g",
+        "name": "Krõbedad küpsised Parmesani juustuga, ROKA, 70 g",
         "price": 2.59,
         "old_price": 3.1900000000000004,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740581111554.jpg",
+        "image": "https://www.selver.ee/img/800/800/resize/8/7/8710588600043.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Täidetud pannkoogid singi ja juustuga, SELVERI KÖÖK, 200g",
+        "price": 2.59,
+        "old_price": 3.1900000000000004,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740581111530.jpg",
         "store": "Selver"
     },
     {
@@ -5593,6 +5726,13 @@
         "store": "Selver"
     },
     {
+        "name": "Hernevõrsed, VÄIKE MAHETALU, 50 g",
+        "price": 2.79,
+        "old_price": 3.59,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4742023130529.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Mahlane kana-karri, PÕLTSAMAA VALMIS!, 380g",
         "price": 3.6899999999999995,
         "old_price": 4.25,
@@ -5614,24 +5754,10 @@
         "store": "Selver"
     },
     {
-        "name": "Täissööt. Kassieine kalavalik Tasty Shreds, FELIX, 320g",
-        "price": 1.55,
-        "old_price": 2.59,
-        "image": "https://www.selver.ee/img/800/800/resize/7/6/7613287650948.jpg",
-        "store": "Selver"
-    },
-    {
         "name": "Pihvid juustuga, RAKVERE, 400 g",
         "price": 3.1900000000000004,
         "old_price": 4.49,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4740003014197.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Küpsetatud kanafilee ribad, KIKAS, 300 g",
-        "price": 4.29,
-        "old_price": 5.69,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740625004224.jpg",
         "store": "Selver"
     },
     {
@@ -5663,24 +5789,10 @@
         "store": "Selver"
     },
     {
-        "name": "Täiendsööt. Kassimaius kalkun&sink, FELIX, 50g",
-        "price": 1.07,
-        "old_price": 1.78,
-        "image": "https://www.selver.ee/img/800/800/resize/7/6/7613036707503.jpg",
-        "store": "Selver"
-    },
-    {
         "name": "Koorejäätis küpsisetükkide ja kakaokreemiga, MESIKÄPP, 270 g",
         "price": 3.29,
         "old_price": 4.62,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4740188019901.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Pehmed kompvekid hapud, RED BAND, 100 g",
-        "price": 0.99,
-        "old_price": 1.49,
-        "image": "https://www.selver.ee/img/800/800/resize/8/0/8013399117435.jpg",
         "store": "Selver"
     },
     {
@@ -5817,6 +5929,13 @@
         "store": "Selver"
     },
     {
+        "name": "Vahukoore-maasikatort, PAGARINI, 850 g",
+        "price": 13.990000000000002,
+        "old_price": 17.49,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4744918010244.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Marjatee Ingver ja Jõhvikas, püramiid kotis 10pk,  PÕHJALA TEETALU, 18 g",
         "price": 5.15,
         "old_price": 6.25,
@@ -5835,6 +5954,13 @@
         "price": 1.49,
         "old_price": 1.9899999999999998,
         "image": "https://www.selver.ee/img/800/800/resize/5/9/5901384504878.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Kartul Gala, ANTSU KARTUL, 2 kg",
+        "price": 2.59,
+        "old_price": 3.59,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4743097000114.jpg",
         "store": "Selver"
     },
     {
@@ -5901,13 +6027,6 @@
         "store": "Selver"
     },
     {
-        "name": "Maisikrõps ketšupimaitseline, CHEETOS, 165 g",
-        "price": 1.79,
-        "old_price": 2.73,
-        "image": "https://www.selver.ee/img/800/800/resize/5/9/5900259067982.jpg",
-        "store": "Selver"
-    },
-    {
         "name": "Rukki näkileivad hapukoore-tillimaitselised, LINKOSUO, 150 g",
         "price": 2.19,
         "old_price": 2.99,
@@ -5919,13 +6038,6 @@
         "price": 5.99,
         "old_price": 7.99,
         "image": "https://www.selver.ee/img/800/800/resize/2/3/2360370100006.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Magusa Tšilli maitselised maisikrõpsud, CHEETOS, 165 g",
-        "price": 1.79,
-        "old_price": 2.73,
-        "image": "https://www.selver.ee/img/800/800/resize/5/9/5900259099129.jpg",
         "store": "Selver"
     },
     {
@@ -5975,13 +6087,6 @@
         "price": 2.49,
         "old_price": 3.49,
         "image": "https://www.selver.ee/img/800/800/resize/4/1/4101540707254.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Pohlasalat, VIIBERGI, 350 g",
-        "price": 3.49,
-        "old_price": 4.99,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4742063000769.jpg",
         "store": "Selver"
     },
     {
@@ -6104,6 +6209,13 @@
         "store": "Selver"
     },
     {
+        "name": "Verikäkk suitsulihaga, KARNI, 300 g",
+        "price": 1.19,
+        "old_price": 1.79,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740579601111.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Verivorstike Tooma (lambasooles), MAKS&MOORITS, 300 g",
         "price": 1.89,
         "old_price": 2.39,
@@ -6125,38 +6237,10 @@
         "store": "Selver"
     },
     {
-        "name": "Täissööt. Sensations kiisueine kalavalik tarrendis, FELIX, 340g",
-        "price": 1.4299999999999997,
-        "old_price": 2.39,
-        "image": "https://www.selver.ee/img/800/800/resize/7/6/7613039917626.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Täissööt. Sensations kiisueine lihavalik tarrendis, FELIX, 340g",
-        "price": 1.4299999999999997,
-        "old_price": 2.39,
-        "image": "https://www.selver.ee/img/800/800/resize/7/6/7613039923016.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Täissööt. Fantastic kiisueine kassipoegadele kana, FELIX, 340g",
-        "price": 1.4299999999999997,
-        "old_price": 2.39,
-        "image": "https://www.selver.ee/img/800/800/resize/7/6/7613039917367.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Täissööt. Fantastic kiisueine kalavalik, FELIX, 340g",
-        "price": 1.4299999999999997,
-        "old_price": 2.39,
-        "image": "https://www.selver.ee/img/800/800/resize/7/6/7613039894774.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Täissööt. Fantastic kiisueine lihavalik, FELIX, 340g",
-        "price": 1.4299999999999997,
-        "old_price": 2.39,
-        "image": "https://www.selver.ee/img/800/800/resize/7/6/7613039894361.jpg",
+        "name": "Troopiline segumahl mango ja passioniviljaga, GOD MORGON, 1,75 L",
+        "price": 5.99,
+        "old_price": 8.15,
+        "image": "https://www.selver.ee/img/800/800/resize/7/3/7313619001171.jpg",
         "store": "Selver"
     },
     {
@@ -6195,24 +6279,10 @@
         "store": "Selver"
     },
     {
-        "name": "Majonees Original, HELLMANN'S, 855 ml",
-        "price": 3.99,
-        "old_price": 7.99,
-        "image": "https://www.selver.ee/img/800/800/resize/8/7/8720182112644.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Kartul Laura, ANTSU KARTUL,  2 kg",
-        "price": 2.59,
-        "old_price": 3.49,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4743097000138.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Nuudli-salaamisalat, SELVERI KÖÖK, 700 g",
-        "price": 5.1899999999999995,
-        "old_price": 6.390000000000001,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740581110922.jpg",
+        "name": "Padrone pipar pakitud, EAT ME, 200 g",
+        "price": 2.39,
+        "old_price": 2.99,
+        "image": "https://www.selver.ee/img/800/800/resize/8/7/8718836084485.jpg",
         "store": "Selver"
     },
     {
@@ -6234,13 +6304,6 @@
         "price": 1.79,
         "old_price": 2.35,
         "image": "https://www.selver.ee/img/800/800/resize/6/4/6430056888293.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Ingverijook Dark Ginger, ROCHESTER, 725 ml",
-        "price": 7.49,
-        "old_price": 9.85,
-        "image": "https://www.selver.ee/img/800/800/resize/5/0/50499625.jpg",
         "store": "Selver"
     },
     {
@@ -6272,6 +6335,13 @@
         "store": "Selver"
     },
     {
+        "name": "Apelsini-šokolaadi keeks, EESTI PAGAR, 300 g",
+        "price": 1.9899999999999998,
+        "old_price": 2.43,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740086020580.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Head ööd! Piimapudrupulber beebiküpsistega ÖKO al. 6k (karbis), HIPP, 250 g",
         "price": 4.49,
         "old_price": 5.05,
@@ -6279,10 +6349,24 @@
         "store": "Selver"
     },
     {
+        "name": "Shot Ingver ja kurkum, RYNKEBY, 500 ml",
+        "price": 3.99,
+        "old_price": 5.17,
+        "image": "https://www.selver.ee/img/800/800/resize/5/7/5705001432113.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "HULGI India pähkel 3tk, PÄHKLINÄPP, 3 x 500 g",
         "price": 19.950000000000003,
         "old_price": 20.07,
         "image": "https://www.selver.ee/img/800/800/resize/2/1/215000000480.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Viinamari punane seemneteta, 500 g",
+        "price": 1.9899999999999998,
+        "old_price": 3.99,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740608072875.jpg",
         "store": "Selver"
     },
     {
@@ -6300,17 +6384,10 @@
         "store": "Selver"
     },
     {
-        "name": "Kirsskobartomat  Red Desire, 250 g",
-        "price": 3.99,
-        "old_price": 4.99,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740608062050.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Kodukandi koorikleib, EESTI PAGAR, 4x75 g",
-        "price": 0.89,
-        "old_price": 0.99,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740086019898.jpg",
+        "name": "Koorejäätis glasuuris 7 x 80 g, VANILLA NINJA, 7 x 80 g",
+        "price": 5.49,
+        "old_price": 7.75,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740188019505.jpg",
         "store": "Selver"
     },
     {
@@ -6342,17 +6419,17 @@
         "store": "Selver"
     },
     {
+        "name": "Küpsisemaitseline jäätis iirise-karamelli kastme ja karamelliga, MAGNUM, 303 g",
+        "price": 4.59,
+        "old_price": 6.05,
+        "image": "https://www.selver.ee/img/800/800/resize/8/7/8711327480438.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Gaseerimata kirsimaitseline vesi, VICHY FRESH, 1,5 L",
         "price": 1.09,
         "old_price": 1.37,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4740019000092.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Kookosjahu, UMAMI, 300 g",
-        "price": 2.39,
-        "old_price": 3.1399999999999997,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4770082323033.jpg",
         "store": "Selver"
     },
     {
@@ -6367,6 +6444,13 @@
         "price": 2.69,
         "old_price": 3.39,
         "image": "https://www.selver.ee/img/800/800/resize/7/6/7622210100917.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Riivjuust mozzarella, SYNNOVE, 200 g",
+        "price": 2.39,
+        "old_price": 3.04,
+        "image": "https://www.selver.ee/img/800/800/resize/5/4/5404015805530.jpg",
         "store": "Selver"
     },
     {
@@ -6454,6 +6538,20 @@
         "store": "Selver"
     },
     {
+        "name": "Suitsutatud metskitseviiul, LINNAMÄE LIHATÖÖSTUS, kg",
+        "price": 29.99,
+        "old_price": 49.99000000000001,
+        "image": "https://www.selver.ee/img/800/800/resize/2/3/2361826800006.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Odrajahuga pelmeenid broilerilihaga Fitlap, UVIC, 400 g",
+        "price": 2.99,
+        "old_price": 3.45,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4745092370032.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Tort Talveunelm, SELVERI KÖÖK, 800 g",
         "price": 12.690000000000001,
         "old_price": 15.989999999999998,
@@ -6496,10 +6594,10 @@
         "store": "Selver"
     },
     {
-        "name": "Mandlijahu, UMAMI, 300 g",
-        "price": 6.390000000000001,
-        "old_price": 8.53,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4770082322111.jpg",
+        "name": "Šokolaadi-brownie tort, VAN KOOK, 1 kg",
+        "price": 14.990000000000002,
+        "old_price": 17.79,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740581110250.jpg",
         "store": "Selver"
     },
     {
@@ -6531,13 +6629,6 @@
         "store": "Selver"
     },
     {
-        "name": "Vinegrett, SELVERI KÖÖK, 550 g",
-        "price": 3.1900000000000004,
-        "old_price": 4.06,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740581110144.jpg",
-        "store": "Selver"
-    },
-    {
         "name": "Hea Une Kaerapuder õunte ja pirnidega, 6+, MILUPA, 250 g",
         "price": 3.99,
         "old_price": 4.95,
@@ -6545,10 +6636,10 @@
         "store": "Selver"
     },
     {
-        "name": "Juustukook, PAGARINI, 850 g",
-        "price": 13.990000000000002,
-        "old_price": 16.99,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4744918010176.jpg",
+        "name": "Marineeritud angerjas, VÄNDRA KALATOOTED, 450 g",
+        "price": 12.99,
+        "old_price": 17.35,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4744423012016.jpg",
         "store": "Selver"
     },
     {
@@ -6573,10 +6664,24 @@
         "store": "Selver"
     },
     {
+        "name": "Koorene piprakaste, FOODSTUDIO, 230 ml",
+        "price": 2.99,
+        "old_price": 3.59,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4744481010283.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Kanafileenagitsad, TALLEGG, 300 g",
         "price": 2.19,
         "old_price": 2.69,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4740046011764.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Cappuccinokook, PAGARINI, 220 g",
+        "price": 3.59,
+        "old_price": 4.49,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4744918010138.jpg",
         "store": "Selver"
     },
     {
@@ -6608,6 +6713,13 @@
         "store": "Selver"
     },
     {
+        "name": "Mustikas karbis, SELVER, 500 g",
+        "price": 12.99,
+        "old_price": 15.989999999999998,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740608052341.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Hapukurk Peipsi pakitud, GERMANI TALU, 400 g",
         "price": 2.69,
         "old_price": 3.45,
@@ -6633,6 +6745,13 @@
         "price": 4.99,
         "old_price": 5.59,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4742801000631.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Ploomtomat karbis, 500g",
+        "price": 2.19,
+        "old_price": 3.29,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740669030098.jpg",
         "store": "Selver"
     },
     {
@@ -6706,6 +6825,13 @@
         "store": "Selver"
     },
     {
+        "name": "Šampinjonid valged, 230 g",
+        "price": 1.49,
+        "old_price": 2.59,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4742960010021.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Kohvioad Espresso Italiano Classico, LAVAZZA, 1 kg",
         "price": 18.99,
         "old_price": 34.99,
@@ -6713,10 +6839,10 @@
         "store": "Selver"
     },
     {
-        "name": "Kanafilee kotlet, SELVERI KÖÖK, 270 g",
-        "price": 4.99,
-        "old_price": 6.09,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740581109551.jpg",
+        "name": "Eesti juust light viilutatud laktoosivaba, EPIIM, 500 g",
+        "price": 3.29,
+        "old_price": 5.07,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740142001522.jpg",
         "store": "Selver"
     },
     {
@@ -6776,17 +6902,17 @@
         "store": "Selver"
     },
     {
+        "name": "Karamell piimatäidisega Sweet Drop, ROSHEN, 150 g",
+        "price": 1.09,
+        "old_price": 1.4700000000000002,
+        "image": "https://www.selver.ee/img/800/800/resize/4/8/4823077623684.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Suitsukala-majoneesisalat, SELVER,kg",
         "price": 12.99,
         "old_price": 16.99,
         "image": "https://www.selver.ee/img/800/800/resize/2/7/2712180000005.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Koorekomm kondenspiima täidisega Milky Splash Toffifee, ROSHEN, 150 g",
-        "price": 1.15,
-        "old_price": 1.68,
-        "image": "https://www.selver.ee/img/800/800/resize/4/8/4823077623714.jpg",
         "store": "Selver"
     },
     {
@@ -6797,10 +6923,24 @@
         "store": "Selver"
     },
     {
+        "name": "Külmsuitsulõhe viilutatud, M.V.WOOL, 500 g",
+        "price": 12.99,
+        "old_price": 18.99,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740192010413.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Galett kikerherne,  LESTELLO, 135 g",
         "price": 2.29,
         "old_price": 2.75,
         "image": "https://www.selver.ee/img/800/800/resize/5/9/5902609001400.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Veisepuljong, FOODSTUDIO, 350 ml",
+        "price": 2.49,
+        "old_price": 3.39,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4744481010443.jpg",
         "store": "Selver"
     },
     {
@@ -6867,13 +7007,6 @@
         "store": "Selver"
     },
     {
-        "name": "Proteiinipuding soolakaramelli, FIT, 150 g",
-        "price": 1.09,
-        "old_price": 1.37,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740036013433.jpg",
-        "store": "Selver"
-    },
-    {
         "name": "Kiirnuudlid tomatimaitselised, KNORR, 65 g",
         "price": 0.59,
         "old_price": 1.15,
@@ -6899,20 +7032,6 @@
         "price": 5.290000000000001,
         "old_price": 6.09,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4770082316387.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Proteiinipuding vanilli, FIT, 150 g",
-        "price": 1.09,
-        "old_price": 1.37,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740036013440.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Proteiinipuding kakao, FIT, 150 g",
-        "price": 1.09,
-        "old_price": 1.37,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740036013426.jpg",
         "store": "Selver"
     },
     {
@@ -6944,17 +7063,17 @@
         "store": "Selver"
     },
     {
+        "name": "Pidupäeva seapraad, RAKVERE LK, kg",
+        "price": 7.99,
+        "old_price": 9.99,
+        "image": "https://www.selver.ee/img/800/800/resize/2/3/2360360600004.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Külmutatud mini-pelmeenid, RANNAROOTSI, 700 g",
         "price": 2.8899999999999997,
         "old_price": 3.89,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4740296011040.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Lahustuv kohv Classic (klaaspurk), NESCAFE, 100g",
-        "price": 4.99,
-        "old_price": 6.99,
-        "image": "https://www.selver.ee/img/800/800/resize/7/6/7613031918867.jpg",
         "store": "Selver"
     },
     {
@@ -7084,10 +7203,24 @@
         "store": "Selver"
     },
     {
-        "name": "Rukola, 75 g",
+        "name": "Punase veini kaste, FOODSTUDIO, 230 ml",
+        "price": 3.29,
+        "old_price": 4.09,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4744481010078.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Kevadrullid tšillikastmega, SELVERI KÖÖK, 200 g",
+        "price": 4.49,
+        "old_price": 5.49,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740581108158.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Salatisegu, 75 g",
         "price": 1.19,
         "old_price": 1.49,
-        "image": "https://www.selver.ee/img/800/800/resize/8/0/8012566023760.jpg",
+        "image": "https://www.selver.ee/img/800/800/resize/8/0/8012566023807.jpg",
         "store": "Selver"
     },
     {
@@ -7133,6 +7266,13 @@
         "store": "Selver"
     },
     {
+        "name": "Toorjuustumääre kalamarjaga, SELVERI KÖÖK, 130 g",
+        "price": 3.49,
+        "old_price": 4.49,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740581108394.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Kevadrullid köögiviljadega, VICI, 900 g",
         "price": 4.59,
         "old_price": 5.54,
@@ -7144,13 +7284,6 @@
         "price": 1.69,
         "old_price": 1.75,
         "image": "https://www.selver.ee/img/800/800/resize/8/7/87188653.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Jogurtijook banaanimaitseline maasika 8-pakk laktoosivaba, VALIO GEFILUS, 800 g",
-        "price": 2.59,
-        "old_price": 3.85,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740125581812.jpg",
         "store": "Selver"
     },
     {
@@ -7172,13 +7305,6 @@
         "price": 3.59,
         "old_price": 4.19,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4779040220469.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Maisikrõps juustumaitseline, CHEETOS, 165 g",
-        "price": 1.79,
-        "old_price": 2.73,
-        "image": "https://www.selver.ee/img/800/800/resize/5/9/5900259068002.jpg",
         "store": "Selver"
     },
     {
@@ -7238,13 +7364,6 @@
         "store": "Selver"
     },
     {
-        "name": "Pasta Carbonara juustu-koore kastmes, KNORR, 55 g",
-        "price": 1.39,
-        "old_price": 2.29,
-        "image": "https://www.selver.ee/img/800/800/resize/8/5/8584057005369.jpg",
-        "store": "Selver"
-    },
-    {
         "name": "Küüslaugukaste, HEINZ, 435 g",
         "price": 3.6899999999999995,
         "old_price": 4.89,
@@ -7252,17 +7371,17 @@
         "store": "Selver"
     },
     {
-        "name": "Lastevorst 77,7%, MAKS&MOORITS, 350 g",
-        "price": 2.39,
-        "old_price": 2.8899999999999997,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740171084398.jpg",
-        "store": "Selver"
-    },
-    {
         "name": "Sõrnik kohupiimaga, SELVERI PAGARID, ca 75 g",
         "price": 1.09,
         "old_price": 1.31,
         "image": "https://www.selver.ee/img/800/800/resize/2/6/2611555000001.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Võileivatort maasuitsusingiga, SELVERI KÖÖK, 500 g",
+        "price": 9.99,
+        "old_price": 13.990000000000002,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740581107847.jpg",
         "store": "Selver"
     },
     {
@@ -7277,6 +7396,13 @@
         "price": 18.99,
         "old_price": 34.99,
         "image": "https://www.selver.ee/img/800/800/resize/8/0/8000070020566.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Forellimari, M.V.WOOL, 450 g",
+        "price": 34.99,
+        "old_price": 49.9,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740192011830.jpg",
         "store": "Selver"
     },
     {
@@ -7336,10 +7462,17 @@
         "store": "Selver"
     },
     {
-        "name": "Hapukapsas porgandiga, SAAREMAA, 1,8 kg",
+        "name": "Kirsstomat punane, 250 g",
+        "price": 0.99,
+        "old_price": 2.59,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740669030012.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Mango karbis, EAT ME, 2 tk",
         "price": 3.99,
-        "old_price": 4.99,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4741150000149.jpg",
+        "old_price": 4.59,
+        "image": "https://www.selver.ee/img/800/800/resize/8/7/8717662020810.jpg",
         "store": "Selver"
     },
     {
@@ -7364,6 +7497,13 @@
         "store": "Selver"
     },
     {
+        "name": "Hirve täissuitsuvorst, RANNAROOTSI, 240 g",
+        "price": 2.79,
+        "old_price": 3.55,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740296010777.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Konserveeritud herned, BONDUELLE, 720 ml",
         "price": 2.49,
         "old_price": 2.99,
@@ -7382,6 +7522,13 @@
         "price": 1.19,
         "old_price": 1.5899999999999999,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4740296010401.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Apelsin võrgus, 1 kg",
+        "price": 1.79,
+        "old_price": 2.29,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740669001548.jpg",
         "store": "Selver"
     },
     {
@@ -7476,6 +7623,13 @@
         "store": "Selver"
     },
     {
+        "name": "Seahakkliha, MAKS&MOORITS, 500 g",
+        "price": 2.39,
+        "old_price": 3.79,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740171075532.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Pähklite ja puuviljade segu, PÄHKLINÄPP, 200 g",
         "price": 2.6500000000000004,
         "old_price": 3.29,
@@ -7487,6 +7641,13 @@
         "price": 5.99,
         "old_price": 8.49,
         "image": "https://www.selver.ee/img/800/800/resize/8/4/8445290446244.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Kohvioad Classic keskmine röst, ARVID NORDQUIST, 500 g",
+        "price": 10.99,
+        "old_price": 15.24,
+        "image": "https://www.selver.ee/img/800/800/resize/7/3/7310760041094.jpg",
         "store": "Selver"
     },
     {
@@ -7543,6 +7704,13 @@
         "price": 3.49,
         "old_price": 4.29,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4770082311580.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Juustu snäkk õrnsuitsuvürtsidega, FARMI, 200 g",
+        "price": 2.59,
+        "old_price": 3.3,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740113091262.jpg",
         "store": "Selver"
     },
     {
@@ -7637,17 +7805,17 @@
         "store": "Selver"
     },
     {
-        "name": "Kapsas varajane, kg",
-        "price": 1.9899999999999998,
-        "old_price": 2.29,
-        "image": "https://www.selver.ee/img/800/800/resize/2/7/2711253000003.jpg",
-        "store": "Selver"
-    },
-    {
         "name": "Premium Kreeka pähkel, GERMUND, 200 g",
         "price": 3.89,
         "old_price": 4.67,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4742155002046.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Kreeka jogurt 10%, SAARE, 380 g",
+        "price": 1.29,
+        "old_price": 1.89,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4742231004551.jpg",
         "store": "Selver"
     },
     {
@@ -7676,6 +7844,13 @@
         "price": 0.79,
         "old_price": 1.07,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4770477231554.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Apelsinimahl viljalihaga, GOD MORGON, 1,75 l",
+        "price": 5.99,
+        "old_price": 8.19,
+        "image": "https://www.selver.ee/img/800/800/resize/7/3/7310865074768.jpg",
         "store": "Selver"
     },
     {
@@ -7798,6 +7973,13 @@
         "store": "Selver"
     },
     {
+        "name": "Valgehallitusjuust Brie sinihallitusjuustuga, ILE DE FRANCE, 125 g",
+        "price": 4.49,
+        "old_price": 6.799999999999999,
+        "image": "https://www.selver.ee/img/800/800/resize/3/1/3161712996153.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Neljaviljapuder banaani ja mustikaga öko 6+, PÕNN, 110 g",
         "price": 1.49,
         "old_price": 1.85,
@@ -7889,17 +8071,17 @@
         "store": "Selver"
     },
     {
-        "name": "Teriyaki kana-nuudliroog, SELVERI KÖÖK, 350 g",
-        "price": 3.99,
-        "old_price": 4.99,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740581104822.jpg",
-        "store": "Selver"
-    },
-    {
         "name": "Põdramaksa pasteet, LINNAMÄE LIHATÖÖSTUS, 200 g",
         "price": 1.89,
         "old_price": 2.39,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4740618002602.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Peedi-lihasalat, SELVERI KÖÖK, 700 g",
+        "price": 4.99,
+        "old_price": 6.6,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740581104761.jpg",
         "store": "Selver"
     },
     {
@@ -7914,6 +8096,13 @@
         "price": 2.29,
         "old_price": 3.13,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4770299390606.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Kartul punane, TALUKARTUL, 2,5 kg",
+        "price": 2.99,
+        "old_price": 3.59,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4742050000130.jpg",
         "store": "Selver"
     },
     {
@@ -7970,6 +8159,13 @@
         "price": 1.09,
         "old_price": 1.29,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4740103010204.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Arbuus seemneteta, kg",
+        "price": 1.69,
+        "old_price": 2.49,
+        "image": "https://www.selver.ee/img/800/800/resize/2/7/2710724000009.jpg",
         "store": "Selver"
     },
     {
@@ -8106,17 +8302,10 @@
         "store": "Selver"
     },
     {
-        "name": "Mulgipuder, SELVERI KÖÖK, 500 g",
-        "price": 2.8899999999999997,
-        "old_price": 3.39,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740581104020.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Kartulipuder, SELVERI KÖÖK, 500 g",
-        "price": 3.29,
-        "old_price": 3.99,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740581103962.jpg",
+        "name": "Ahjukartul, SELVERI KÖÖK, 350 g",
+        "price": 2.99,
+        "old_price": 3.62,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740581104044.jpg",
         "store": "Selver"
     },
     {
@@ -8124,13 +8313,6 @@
         "price": 2.69,
         "old_price": 3.29,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4740581103948.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Peedi-lihasalat, SELVERI KÖÖK, 200 g",
-        "price": 1.9899999999999998,
-        "old_price": 2.53,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740581103696.jpg",
         "store": "Selver"
     },
     {
@@ -8183,10 +8365,10 @@
         "store": "Selver"
     },
     {
-        "name": "Vaarikas karbis, 125 g",
-        "price": 3.99,
-        "old_price": 5.99,
-        "image": "https://www.selver.ee/img/800/800/resize/8/4/8424059002013.jpg",
+        "name": "Soolatud maapähkel, PCD, 200 g",
+        "price": 1.39,
+        "old_price": 1.68,
+        "image": "https://www.selver.ee/img/800/800/resize/8/7/8710411011992.jpg",
         "store": "Selver"
     },
     {
@@ -8253,10 +8435,24 @@
         "store": "Selver"
     },
     {
+        "name": "Kiivi kollane karbis, 500 g",
+        "price": 1.9899999999999998,
+        "old_price": 2.79,
+        "image": "https://www.selver.ee/img/800/800/resize/8/0/8033355722015.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Üllatusmuna Kinder Joy, FERRERO, 20 g",
         "price": 1.55,
         "old_price": 1.89,
         "image": "https://www.selver.ee/img/800/800/resize/8/0/80310891.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Loorber, 50 g",
+        "price": 2.79,
+        "old_price": 3.59,
+        "image": "https://www.selver.ee/img/800/800/resize/8/0/8028495000345.jpg",
         "store": "Selver"
     },
     {
@@ -8271,6 +8467,13 @@
         "price": 4.99,
         "old_price": 5.39,
         "image": "https://www.selver.ee/img/800/800/resize/8/0/80177173.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Kirsskobartomat, 500 g",
+        "price": 3.79,
+        "old_price": 4.99,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740608061190.jpg",
         "store": "Selver"
     },
     {
@@ -8341,6 +8544,13 @@
         "price": 1.29,
         "old_price": 1.79,
         "image": "https://www.selver.ee/img/800/800/resize/8/0/8002270000218.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Palsamiäädikakreem, PONTI, 250 g",
+        "price": 3.1900000000000004,
+        "old_price": 4.56,
+        "image": "https://www.selver.ee/img/800/800/resize/8/0/8001010076568.jpg",
         "store": "Selver"
     },
     {
@@ -8547,6 +8757,13 @@
         "store": "Selver"
     },
     {
+        "name": "Filtri-,kannu-ja presskannukohv Mellan keskmine röst, ARVID NORDQUIST, 500 g",
+        "price": 10.99,
+        "old_price": 15.24,
+        "image": "https://www.selver.ee/img/800/800/resize/7/3/7310760012896.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Toorjuust küüslaugu ja ürtidega, PHILADELPHIA, 200 g",
         "price": 2.99,
         "old_price": 3.99,
@@ -8642,13 +8859,6 @@
         "price": 6.99,
         "old_price": 10.489999999999998,
         "image": "https://www.selver.ee/img/800/800/resize/6/4/6418474020013.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Mahe Mungoaidu, LÕUNAIDU, 150 g",
-        "price": 1.69,
-        "old_price": 1.89,
-        "image": "https://www.selver.ee/img/800/800/resize/6/4/6416332000122.jpg",
         "store": "Selver"
     },
     {
@@ -8778,6 +8988,13 @@
         "store": "Selver"
     },
     {
+        "name": "Karastusjook Coca-Cola Zero, COCA-COLA ZERO, 2 L",
+        "price": 2.19,
+        "old_price": 2.85,
+        "image": "https://www.selver.ee/img/800/800/resize/5/0/5000112651348.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Karastusjook Coca-Cola Zero, COCA-COLA ZERO, 500 ml",
         "price": 0.99,
         "old_price": 1.35,
@@ -8796,6 +9013,13 @@
         "price": 2.59,
         "old_price": 3.59,
         "image": "https://www.selver.ee/img/800/800/resize/5/4/5411188110835.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Oad tomati kastmes, NOLIKO, 370 ml",
+        "price": 1.69,
+        "old_price": 2.02,
+        "image": "https://www.selver.ee/img/800/800/resize/5/4/5410153518331.jpg",
         "store": "Selver"
     },
     {
@@ -8841,13 +9065,6 @@
         "store": "Selver"
     },
     {
-        "name": "Ingverijook, ROCHESTER, 725 ml",
-        "price": 7.49,
-        "old_price": 9.85,
-        "image": "https://www.selver.ee/img/800/800/resize/5/0/50499557.jpg",
-        "store": "Selver"
-    },
-    {
         "name": "Karastusjook Cherrytree Cola, FENTIMANS, 275 ml",
         "price": 1.89,
         "old_price": 2.43,
@@ -8887,20 +9104,6 @@
         "price": 1.9899999999999998,
         "old_price": 2.49,
         "image": "https://www.selver.ee/img/800/800/resize/5/0/5000157024671.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Kirssploomtomat, 250 g",
-        "price": 0.99,
-        "old_price": 2.29,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740608060438.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Šokolaadimaitselised pallikesed, START, 500 g",
-        "price": 2.99,
-        "old_price": 3.55,
-        "image": "https://www.selver.ee/img/800/800/resize/4/8/4820008125477.jpg",
         "store": "Selver"
     },
     {
@@ -9023,6 +9226,13 @@
         "store": "Selver"
     },
     {
+        "name": "Karastusjook Coca-Cola, COCA-COLA, 2 L",
+        "price": 2.19,
+        "old_price": 2.85,
+        "image": "https://www.selver.ee/img/800/800/resize/5/0/5000112651355.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Kook Werneri Napoleon, GUSTAV, 450g",
         "price": 4.99,
         "old_price": 6.49,
@@ -9044,13 +9254,6 @@
         "store": "Selver"
     },
     {
-        "name": "Kartul kollane, TALUKARTUL, 2,5 kg",
-        "price": 2.99,
-        "old_price": 3.99,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4742050000109.jpg",
-        "store": "Selver"
-    },
-    {
         "name": "Rapsiõli Olivia, OLIVIA, 1 l",
         "price": 2.69,
         "old_price": 3.59,
@@ -9059,9 +9262,37 @@
     },
     {
         "name": "Frillis lõigatud, GRÜNE FEE, 1 tk",
-        "price": 1.39,
+        "price": 1.19,
         "old_price": 2.49,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4741116000213.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Basiilik, GRÜNE FEE, 1 tk",
+        "price": 1.89,
+        "old_price": 2.49,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4741116000077.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Till potis, GRÜNE FEE, tk",
+        "price": 1.89,
+        "old_price": 2.29,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4741116000046.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Lehtsalat potis, GRÜNE FEE, 1 tk",
+        "price": 1.39,
+        "old_price": 1.9899999999999998,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4741116000015.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Suflee lõhefileest, AVEKTRA, 220 g",
+        "price": 3.79,
+        "old_price": 4.39,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740689900210.jpg",
         "store": "Selver"
     },
     {
@@ -9072,22 +9303,22 @@
         "store": "Selver"
     },
     {
-        "name": "Mustikas karbis, 125 g",
-        "price": 2.59,
-        "old_price": 3.99,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740608051504.jpg",
+        "name": "Avokaado karbis, 2tk",
+        "price": 1.5899999999999999,
+        "old_price": 2.49,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740669000602.jpg",
         "store": "Selver"
     },
     {
-        "name": "Klementiin pakitud, 1,5 kg",
-        "price": 2.99,
-        "old_price": 3.49,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740608010037.jpg",
+        "name": "Maasikas pakendatud, 250 g",
+        "price": 3.99,
+        "old_price": 5.99,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740608051085.jpg",
         "store": "Selver"
     },
     {
         "name": "Sealihasnäkk, SELVER, 85 g",
-        "price": 1.19,
+        "price": 1.29,
         "old_price": 1.69,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4740581411104.jpg",
         "store": "Selver"
@@ -9163,6 +9394,13 @@
         "store": "Selver"
     },
     {
+        "name": "Sealihasült, RANNAROOTSI, 330 g",
+        "price": 2.19,
+        "old_price": 2.79,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740296000228.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Kohupiimakreem rabarberikisselliga, EMMA, 150 g",
         "price": 0.79,
         "old_price": 1.01,
@@ -9184,10 +9422,24 @@
         "store": "Selver"
     },
     {
+        "name": "Keefir 2,5%, HELLUS, 1 kg",
+        "price": 1.19,
+        "old_price": 1.5899999999999999,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740294010731.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Karastusjook Coca-Cola, COCA-COLA, 500 ml",
         "price": 0.99,
         "old_price": 1.35,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/47402126.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Külmsuitsu forellifilee, M.V.WOOL, 100 g",
+        "price": 2.99,
+        "old_price": 4.49,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740192011519.jpg",
         "store": "Selver"
     },
     {
@@ -9198,10 +9450,10 @@
         "store": "Selver"
     },
     {
-        "name": "Soolalõhe fileelõigud viilutatud, M.V.WOOL, 100 g",
-        "price": 2.99,
-        "old_price": 4.09,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740192010017.jpg",
+        "name": "Kirsid kivideta, HÄRMAVILI, 400 g",
+        "price": 0.99,
+        "old_price": 5.59,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740188910970.jpg",
         "store": "Selver"
     },
     {
@@ -9209,6 +9461,13 @@
         "price": 1.35,
         "old_price": 1.78,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4740188900735.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Vanillimaitseline koorejäätis, BALBIINO, 2,250 kg",
+        "price": 12.99,
+        "old_price": 17.27,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740188015613.jpg",
         "store": "Selver"
     },
     {
@@ -9254,10 +9513,10 @@
         "store": "Selver"
     },
     {
-        "name": "Hapukoor 20% kile, FARMI, 500 g",
-        "price": 1.29,
-        "old_price": 1.69,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740123000759.jpg",
+        "name": "Juustu ürdisnäkk, FARMI, 200 g",
+        "price": 2.59,
+        "old_price": 3.3,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740123001527.jpg",
         "store": "Selver"
     },
     {
@@ -9317,6 +9576,13 @@
         "store": "Selver"
     },
     {
+        "name": "Rukkisepik viilutatud, EESTI PAGAR, 300 g",
+        "price": 0.99,
+        "old_price": 1.19,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740086009981.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Tosta Rukkiröst, EESTI PAGAR, 390 g",
         "price": 1.19,
         "old_price": 1.41,
@@ -9331,10 +9597,10 @@
         "store": "Selver"
     },
     {
-        "name": "Õnne sepik viilutatud, EESTI PAGAR, 300 g",
-        "price": 0.89,
-        "old_price": 1.09,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740086000094.jpg",
+        "name": "Siirup jõhvikamaitseline, HELIIS, 1,5 L",
+        "price": 2.99,
+        "old_price": 3.79,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740077002663.jpg",
         "store": "Selver"
     },
     {
@@ -9849,10 +10115,24 @@
         "store": "Selver"
     },
     {
+        "name": "Laim Tahiti, kg",
+        "price": 3.99,
+        "old_price": 6.390000000000001,
+        "image": "https://www.selver.ee/img/800/800/resize/2/7/2707963000006.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Klassikaline ahjubroiler, TALLEGG, kg",
         "price": 3.99,
         "old_price": 6.99,
         "image": "https://www.selver.ee/img/800/800/resize/2/3/2364018900003.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Punane viinamari Red Globe, kg",
+        "price": 4.49,
+        "old_price": 4.99,
+        "image": "https://www.selver.ee/img/800/800/resize/2/7/2705505000002.jpg",
         "store": "Selver"
     },
     {
@@ -9870,24 +10150,45 @@
         "store": "Selver"
     },
     {
-        "name": "Vikerforellifilee B-trim, SAARE KALA, kg",
-        "price": 14.990000000000002,
-        "old_price": 22.9,
-        "image": "https://www.selver.ee/img/800/800/resize/2/7/2702377000000.jpg",
+        "name": "Lõhe roogitud, jahutatud, M.V.WOOL, kg",
+        "price": 9.99,
+        "old_price": 12.99,
+        "image": "https://www.selver.ee/img/800/800/resize/2/7/2703266000002.jpg",
         "store": "Selver"
     },
     {
-        "name": "Õun Golden, kg",
-        "price": 1.89,
-        "old_price": 2.8899999999999997,
-        "image": "https://www.selver.ee/img/800/800/resize/2/7/2701379000001.jpg",
+        "name": "Bataat, kg",
+        "price": 1.69,
+        "old_price": 1.9899999999999998,
+        "image": "https://www.selver.ee/img/800/800/resize/2/3/2300297300004.jpg",
         "store": "Selver"
     },
     {
-        "name": "Õun Tellissaare, kg",
-        "price": 2.69,
-        "old_price": 3.29,
-        "image": "https://www.selver.ee/img/800/800/resize/2/7/2701374000006.jpg",
+        "name": "Õun Kanzi, kg",
+        "price": 3.29,
+        "old_price": 3.99,
+        "image": "https://www.selver.ee/img/800/800/resize/2/7/2702341000005.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Ananass, kg",
+        "price": 1.79,
+        "old_price": 2.29,
+        "image": "https://www.selver.ee/img/800/800/resize/2/7/2701876000009.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Pirn Conference, kg",
+        "price": 1.69,
+        "old_price": 1.9899999999999998,
+        "image": "https://www.selver.ee/img/800/800/resize/2/7/2701385000002.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Õun Jonagored/Jonagold, kg",
+        "price": 1.19,
+        "old_price": 1.5899999999999999,
+        "image": "https://www.selver.ee/img/800/800/resize/2/7/2701381000006.jpg",
         "store": "Selver"
     },
     {
@@ -9898,52 +10199,45 @@
         "store": "Selver"
     },
     {
-        "name": "Hurmaa, kg",
-        "price": 3.6899999999999995,
-        "old_price": 4.49,
-        "image": "https://www.selver.ee/img/800/800/resize/2/7/2700068000001.jpg",
+        "name": "Pomel Honey, kg",
+        "price": 1.15,
+        "old_price": 1.29,
+        "image": "https://www.selver.ee/img/800/800/resize/2/7/2700049000006.jpg",
         "store": "Selver"
     },
     {
-        "name": "Spargelkapsas ehk brokoli, kg",
-        "price": 2.99,
-        "old_price": 4.19,
-        "image": "https://www.selver.ee/img/800/800/resize/2/7/2700055000007.jpg",
+        "name": "Avokaado, kg",
+        "price": 4.39,
+        "old_price": 4.99,
+        "image": "https://www.selver.ee/img/800/800/resize/2/7/2700014000000.jpg",
         "store": "Selver"
     },
     {
-        "name": "Jääsalat, kg",
-        "price": 2.59,
-        "old_price": 3.59,
-        "image": "https://www.selver.ee/img/800/800/resize/2/7/2700031000007.jpg",
+        "name": "Melon kollane, kg",
+        "price": 1.9899999999999998,
+        "old_price": 2.59,
+        "image": "https://www.selver.ee/img/800/800/resize/2/7/2700012000002.jpg",
         "store": "Selver"
     },
     {
-        "name": "Punane sibul, kg",
-        "price": 0.89,
-        "old_price": 1.39,
-        "image": "https://www.selver.ee/img/800/800/resize/2/7/2700024000007.jpg",
+        "name": "Greip Star Ruby, kg",
+        "price": 1.9899999999999998,
+        "old_price": 2.49,
+        "image": "https://www.selver.ee/img/800/800/resize/2/7/2700010000004.jpg",
         "store": "Selver"
     },
     {
-        "name": "Ingver, kg",
-        "price": 2.99,
-        "old_price": 4.29,
-        "image": "https://www.selver.ee/img/800/800/resize/2/7/2700021000000.jpg",
+        "name": "Õun Granny Smith, kg",
+        "price": 1.9899999999999998,
+        "old_price": 3.29,
+        "image": "https://www.selver.ee/img/800/800/resize/2/7/2700009000008.jpg",
         "store": "Selver"
     },
     {
-        "name": "Kurk Luunja, GRÜNE FEE, kg",
-        "price": 4.49,
-        "old_price": 5.39,
-        "image": "https://www.selver.ee/img/800/800/resize/2/7/2700013000001.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Sidrun, kg",
-        "price": 1.49,
-        "old_price": 2.29,
-        "image": "https://www.selver.ee/img/800/800/resize/2/7/2700004000003.jpg",
+        "name": "Hele viinamari seemneteta Sugar Crisp, kg",
+        "price": 5.99,
+        "old_price": 6.99,
+        "image": "https://www.selver.ee/img/800/800/resize/2/7/2700006000001.jpg",
         "store": "Selver"
     },
     {
@@ -9954,8 +10248,8 @@
         "store": "Selver"
     },
     {
-        "name": "Apelsin Midnight, kg",
-        "price": 1.9899999999999998,
+        "name": "Apelsin Navel Late, kg",
+        "price": 1.39,
         "old_price": 2.59,
         "image": "https://www.selver.ee/img/800/800/resize/2/7/2700002000005.jpg",
         "store": "Selver"
@@ -9982,38 +10276,24 @@
         "store": "Selver"
     },
     {
-        "name": "Eksootika kinkekarp, EAT ME, 1 tk",
-        "price": 29.99,
-        "old_price": 34.9,
-        "image": "https://www.selver.ee/img/800/800/resize/8/7/8718963184552.jpg",
+        "name": "Apelsin Navel Chocolate võrgus",
+        "price": 2.79,
+        "old_price": 3.29,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740669000640.jpg",
         "store": "Selver"
     },
     {
-        "name": "Verivorstid Päkapiku, RANNAROOTSI, 330 g",
-        "price": 1.89,
-        "old_price": 2.99,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740296001188.jpg",
+        "name": "Apelsinimahl viljalihaga 100%, DON SIMON, 2 L",
+        "price": 4.49,
+        "old_price": 5.59,
+        "image": "https://www.selver.ee/img/800/800/resize/8/4/8410261608808.jpg",
         "store": "Selver"
     },
     {
-        "name": "Viinamari hele seemneteta, SELVER, 500 g",
-        "price": 2.49,
-        "old_price": 3.99,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740608070581.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Klementiin, kg",
-        "price": 1.39,
-        "old_price": 1.69,
-        "image": "https://www.selver.ee/img/800/800/resize/2/7/2702267000004.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Mozzarella Burrata, NONNO NANNI, 125 g",
-        "price": 1.79,
-        "old_price": 2.99,
-        "image": "https://www.selver.ee/img/800/800/resize/8/0/8007222205802.jpg",
+        "name": "Seapraad Rakvere, RAKVERE LK, kg",
+        "price": 4.99,
+        "old_price": 7.84,
+        "image": "https://www.selver.ee/img/800/800/resize/2/3/2360381900008.jpg",
         "store": "Selver"
     }
 ]
