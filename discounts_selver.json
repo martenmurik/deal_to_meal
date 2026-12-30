@@ -1,12 +1,5 @@
 [
     {
-        "name": "Pasta Carbonara juustu-koore kastmes, KNORR, 55 g",
-        "price": 1.39,
-        "old_price": 2.29,
-        "image": "https://www.selver.ee/img/800/800/resize/8/5/8584057005369.jpg",
-        "store": "Selver"
-    },
-    {
         "name": "Majonees Original, HELLMANN'S, 855 ml",
         "price": 3.99,
         "old_price": 7.99,
@@ -39,6 +32,13 @@
         "price": 2.99,
         "old_price": 5.789999999999999,
         "image": "https://www.selver.ee/img/800/800/resize/8/7/8721317711008.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Pasta Carbonara juustu-koore kastmes, KNORR, 55 g",
+        "price": 1.39,
+        "old_price": 2.29,
+        "image": "https://www.selver.ee/img/800/800/resize/8/5/8584057005369.jpg",
         "store": "Selver"
     },
     {
@@ -1206,7 +1206,7 @@
     {
         "name": "Piprane ahjusteik, LINNAMÄE LIHATÖÖSTUS, 500 g",
         "price": 5.99,
-        "old_price": 7.59,
+        "old_price": 6.99,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4740618009434.jpg",
         "store": "Selver"
     },
@@ -3472,6 +3472,13 @@
         "store": "Selver"
     },
     {
+        "name": "Mango-passionivilja batoon, TROPICKS, 20 g",
+        "price": 0.69,
+        "old_price": 0.99,
+        "image": "https://www.selver.ee/img/800/800/resize/7/6/7640130034730.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Hummus kikerhernekrõpsudega, RIBELLA, 130 g",
         "price": 1.79,
         "old_price": 2.12,
@@ -5247,13 +5254,6 @@
         "price": 3.99,
         "old_price": 5.39,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4744735010885.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Klassikalised trühvlid, KALEV, 160 g",
-        "price": 7.87,
-        "old_price": 9.97,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740012028611.jpg",
         "store": "Selver"
     },
     {
@@ -10217,13 +10217,6 @@
         "price": 1.9899999999999998,
         "old_price": 2.49,
         "image": "https://www.selver.ee/img/800/800/resize/2/7/2700010000004.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Õun Granny Smith, kg",
-        "price": 1.9899999999999998,
-        "old_price": 3.29,
-        "image": "https://www.selver.ee/img/800/800/resize/2/7/2700009000008.jpg",
         "store": "Selver"
     },
     {
