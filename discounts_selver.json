@@ -1155,13 +1155,6 @@
         "store": "Selver"
     },
     {
-        "name": "Piparkoogitaigen apelsiniga, VAN KOOK,",
-        "price": 3.89,
-        "old_price": 4.59,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740581115415.jpg",
-        "store": "Selver"
-    },
-    {
         "name": "Piparkoogitiramisu, SELVERI KÖÖK,",
         "price": 5.99,
         "old_price": 6.99,
@@ -2639,13 +2632,6 @@
         "store": "Selver"
     },
     {
-        "name": "Keefirijogurt mango-apelsini, HELLUS, 380 g",
-        "price": 1.29,
-        "old_price": 1.65,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740036018377.jpg",
-        "store": "Selver"
-    },
-    {
         "name": "Keefirijogurt kirsi-ploomi, HELLUS, 380 g",
         "price": 1.39,
         "old_price": 1.65,
@@ -2807,13 +2793,6 @@
         "store": "Selver"
     },
     {
-        "name": "Krõbe kaeraküpsis, MARMITON, 150 g",
-        "price": 1.19,
-        "old_price": 1.4700000000000002,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740059811658.jpg",
-        "store": "Selver"
-    },
-    {
         "name": "Oliivijääkõli, SELVER, 750ml",
         "price": 3.99,
         "old_price": 6.49,
@@ -2916,20 +2895,6 @@
         "price": 10.99,
         "old_price": 21.9,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4740218004679.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Jõulueine, SELVERI KÖÖK, 350 g",
-        "price": 3.59,
-        "old_price": 4.29,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740581114401.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Piparkoogiglasuur sinine, SELVERI KÖÖK, 100g",
-        "price": 1.25,
-        "old_price": 1.5899999999999999,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740581114036.jpg",
         "store": "Selver"
     },
     {
@@ -3959,13 +3924,6 @@
         "price": 1.39,
         "old_price": 2.02,
         "image": "https://www.selver.ee/img/800/800/resize/8/0/8000889201019.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Jõulutarretis, SELVERI KÖÖK, 150 g",
-        "price": 0.79,
-        "old_price": 0.99,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740581113602.jpg",
         "store": "Selver"
     },
     {
@@ -6167,13 +6125,6 @@
         "store": "Selver"
     },
     {
-        "name": "Piparkoogitainas, SELVERI KÖÖK, 500 g",
-        "price": 2.69,
-        "old_price": 3.49,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740581103757.jpg",
-        "store": "Selver"
-    },
-    {
         "name": "Piparkoogid apelsinitükkidega, MARMITON, 300 g",
         "price": 3.79,
         "old_price": 5.1899999999999995,
@@ -6650,6 +6601,20 @@
         "store": "Selver"
     },
     {
+        "name": "BBQ täissuitsuvorst, NÕO, 250 g",
+        "price": 3.99,
+        "old_price": 5.09,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740574092020.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Hirve täissuitsuvorst, RANNAROOTSI, 240 g",
+        "price": 2.79,
+        "old_price": 3.55,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740296010777.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Kaerajook kaltsiumi ja vitamiinidega, magustamata laktoosivaba, ALPRO, 1 l",
         "price": 2.59,
         "old_price": 3.59,
@@ -6738,13 +6703,6 @@
         "price": 3.6899999999999995,
         "old_price": 4.39,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4744021010162.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Kodune piparkoogitainas, VAN KOOK, 450 g",
-        "price": 3.59,
-        "old_price": 4.29,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740581109827.jpg",
         "store": "Selver"
     },
     {
@@ -7161,45 +7119,10 @@
         "store": "Selver"
     },
     {
-        "name": "Piparkoogimaius pohlakastmega, SELVERI KÖÖK, 140 g",
-        "price": 1.49,
-        "old_price": 1.79,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740581108530.jpg",
-        "store": "Selver"
-    },
-    {
         "name": "Segasööt. Rasvapall lindude toitmiseks 5-pakk, FRIENDS FOOD, 450 g",
         "price": 1.69,
         "old_price": 2.12,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4740053006388.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Piparkoogiglasuur kollane, SELVERI KÖÖK, 100g",
-        "price": 1.25,
-        "old_price": 1.5899999999999999,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740581108455.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Piparkoogiglasuur roosa, SELVERI KÖÖK, 100g",
-        "price": 1.25,
-        "old_price": 1.5899999999999999,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740581108448.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Piparkoogiglasuur roheline, SELVERI KÖÖK, 100g",
-        "price": 1.25,
-        "old_price": 1.5899999999999999,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740581108431.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Piparkoogiglasuur valge, SELVERI KÖÖK, 100g",
-        "price": 1.25,
-        "old_price": 1.5899999999999999,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740581108424.jpg",
         "store": "Selver"
     },
     {
@@ -7483,20 +7406,6 @@
         "store": "Selver"
     },
     {
-        "name": "BBQ täissuitsuvorst, NÕO, 250 g",
-        "price": 3.99,
-        "old_price": 5.09,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740574092020.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Hirve täissuitsuvorst, RANNAROOTSI, 240 g",
-        "price": 2.79,
-        "old_price": 3.55,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740296010777.jpg",
-        "store": "Selver"
-    },
-    {
         "name": "Konserveeritud herned, BONDUELLE, 720 ml",
         "price": 2.49,
         "old_price": 2.99,
@@ -7606,6 +7515,13 @@
         "price": 1.9899999999999998,
         "old_price": 2.49,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4740073072059.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Nuudliroog Japanese Classic, OYAKATA, 93 g",
+        "price": 1.49,
+        "old_price": 1.9899999999999998,
+        "image": "https://www.selver.ee/img/800/800/resize/5/9/5901384507794.jpg",
         "store": "Selver"
     },
     {
@@ -7942,6 +7858,13 @@
         "price": 1.89,
         "old_price": 2.35,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4740493567562.jpg",
+        "store": "Selver"
+    },
+    {
+        "name": "Rakvere viiner, RAKVERE, 500 g",
+        "price": 2.8899999999999997,
+        "old_price": 3.45,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740003005706.jpg",
         "store": "Selver"
     },
     {
@@ -9667,6 +9590,13 @@
         "store": "Selver"
     },
     {
+        "name": "Krõbe kaeraküpsis, MARMITON, 150 g",
+        "price": 1.19,
+        "old_price": 1.4700000000000002,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740059811658.jpg",
+        "store": "Selver"
+    },
+    {
         "name": "Rosinaküpsised Tallinn, MARMITON, 350 g",
         "price": 2.49,
         "old_price": 3.1900000000000004,
@@ -9881,13 +9811,6 @@
         "price": 3.99,
         "old_price": 5.99,
         "image": "https://www.selver.ee/img/800/800/resize/4/7/4740003005911.jpg",
-        "store": "Selver"
-    },
-    {
-        "name": "Rakvere viiner, RAKVERE, 500 g",
-        "price": 2.8899999999999997,
-        "old_price": 3.45,
-        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740003005706.jpg",
         "store": "Selver"
     },
     {
@@ -10248,10 +10171,10 @@
         "store": "Selver"
     },
     {
-        "name": "Nuudliroog Japanese Classic, OYAKATA, 93 g",
-        "price": 1.49,
-        "old_price": 1.9899999999999998,
-        "image": "https://www.selver.ee/img/800/800/resize/5/9/5901384507794.jpg",
+        "name": "Keefirijogurt mango-apelsini, HELLUS, 380 g",
+        "price": 1.29,
+        "old_price": 1.65,
+        "image": "https://www.selver.ee/img/800/800/resize/4/7/4740036018377.jpg",
         "store": "Selver"
     }
 ]
